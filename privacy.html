@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<!-- ═══ SEO META ═══ -->
+<title>Privacy Policy | UPSC A2Z</title>
+<meta name="description" content="How UPSC A2Z handles your data: what we collect if you sign in, why, where it is stored, and how to ask us to delete your account and data."/>
+<meta name="author" content="UPSC A2Z"/>
+<meta name="robots" content="index, follow"/>
+<meta name="theme-color" content="#f9f6f0"/>
+<link rel="canonical" href="https://upsca2z.com/privacy.html"/>
+
+<!-- ═══ FAVICON ═══ -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Privacy Policy | UPSC A2Z"/>
+<meta property="og:description" content="How UPSC A2Z handles your data: what we collect if you sign in, why, where it is stored, and how to ask us to delete your account and data."/>
+<meta property="og:url" content="https://upsca2z.com/privacy.html"/>
+<meta property="og:site_name" content="UPSC A2Z"/>
+<meta property="og:locale" content="en_IN"/>
+<meta property="og:image" content="https://upsca2z.com/og-image.jpg"/>
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Privacy Policy | UPSC A2Z"/>
+<meta name="twitter:description" content="How UPSC A2Z handles your data: what we collect if you sign in, why, where it is stored, and how to ask us to delete your account and data."/>
+<meta name="twitter:image" content="https://upsca2z.com/og-image.jpg"/>
+
+<!-- Fonts: preload + async-swap (loadCSS pattern) so the Google Fonts request no
+     longer blocks first render; weight list trimmed to exactly what the CSS below
+     uses (Bricolage 700/800, IBM Plex Sans 400/500/600/700 — was requesting 400 &
+     600 for Bricolage and missing 700 for IBM Plex Sans, neither of which matched
+     actual usage). font-display=swap is already set via the Google Fonts param. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'"/>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"/></noscript>
+
+<style>
+/* ══════════════════════════════════════════
+   DESIGN TOKENS
+══════════════════════════════════════════ */
+:root {
+  --bg:       #f8f5ee;
+  --surf:     #ffffff;
+  --surf2:    #f2ede0;
+  --surf3:    #e9e2d0;
+  --bdr:      #e0d9cb;
+  --bdr2:     #cec5b0;
+  --acc:      #c0392b;      /* deeper, more premium red */
+  --acc2:     #a93226;
+  --acc-light:rgba(192,57,43,0.08);
+  --acc-mid:  rgba(192,57,43,0.14);
+  --green:    #1e6b32;
+  --blue:     #1565c0;
+  --amber:    #b45309;
+  --purple:   #5b21b6;
+  --teal:     #0f766e;
+  --txt:      #18150f;
+  --txt2:     #46413a;
+  --txt3:     #796f62;
+  --free-bg:  #052e16;
+  --free-txt: #bbf7d0;
+  --r:        14px;
+  --r2:       8px;
+  --r3:       24px;
+  --sh-sm:    0 2px 8px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.03);
+  --sh-md:    0 8px 28px rgba(0,0,0,0.07), 0 2px 6px rgba(0,0,0,0.04);
+  --sh-lg:    0 20px 48px rgba(192,57,43,0.14), 0 4px 12px rgba(0,0,0,0.06);
+  --ease:     cubic-bezier(0.4,0,0.2,1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'IBM Plex Sans', sans-serif;
+  background: var(--bg);
+  color: var(--txt);
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ══════════════════════════════════════════
+   BACKGROUND
+══════════════════════════════════════════ */
+.bg-mesh {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 50% at 0% 0%, rgba(192,57,43,0.05) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(21,101,192,0.04) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 50% at 50% 0%, rgba(30,107,50,0.03) 0%, transparent 60%);
+}
+
+/* ══════════════════════════════════════════
+   NAV
+══════════════════════════════════════════ */
+.nav {
+  position: sticky; top: 0; z-index: 200;
+  background: rgba(248,245,238,0.88);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--bdr);
+  /* Indian tricolor top bar — thin and tasteful */
+  border-top: 3px solid transparent;
+  border-image: linear-gradient(90deg, #FF9933 0% 33%, #FFFFFF 33% 66%, #138808 66% 100%) 1 0 0 0;
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 20px; gap: 16px;
+}
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0; }
+.logo-icon {
+  width: 34px; height: 34px;
+  background: linear-gradient(135deg, var(--acc), var(--acc2));
+  border-radius: 9px; display: flex; align-items: center; justify-content: center;
+  font-size: 16px; box-shadow: 0 3px 10px rgba(192,57,43,0.28); color: #fff;
+}
+.logo-txt {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 800; font-size: 1.2rem; color: var(--txt); letter-spacing: -0.02em;
+}
+.logo-txt span { color: var(--acc); }
+
+.nav-links { display: flex; align-items: center; gap: 2px; list-style: none; }
+.nav-links a {
+  padding: 7px 13px; font-size: 0.875rem; font-weight: 500; color: var(--txt2);
+  text-decoration: none; border-radius: var(--r2); transition: all 0.2s var(--ease);
+}
+.nav-links a:hover { color: var(--txt); background: rgba(0,0,0,0.05); }
+.nav-cta {
+  padding: 9px 20px;
+  background: var(--acc); color: #fff;
+  border-radius: var(--r2); font-size: 0.875rem; font-weight: 600;
+  text-decoration: none; white-space: nowrap;
+  box-shadow: 0 3px 10px rgba(192,57,43,0.22);
+  transition: all 0.2s var(--ease);
+}
+.nav-cta:hover { background: var(--acc2); transform: translateY(-1px); box-shadow: 0 5px 14px rgba(192,57,43,0.30); }
+
+/* Mobile nav */
+.nav-mob-btn {
+  display: none; background: none; border: 1px solid var(--bdr);
+  border-radius: var(--r2); padding: 8px 12px;
+  cursor: pointer; color: var(--txt); font-size: 1.1rem; line-height: 1;
+}
+.mob-menu {
+  display: none; flex-direction: column;
+  padding: 12px 20px 20px; background: var(--surf);
+  border-bottom: 1px solid var(--bdr);
+  position: absolute; width: 100%; top: 100%; left: 0;
+  box-shadow: var(--sh-md); z-index: 199;
+}
+.mob-menu.open { display: flex; animation: slideDown 0.25s var(--ease) forwards; }
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.mob-menu a {
+  padding: 13px 0; font-weight: 500; font-size: 0.95rem;
+  color: var(--txt2); text-decoration: none;
+  border-bottom: 1px solid var(--bdr);
+  transition: color 0.15s;
+}
+.mob-menu a:hover { color: var(--txt); }
+.mob-menu a:last-child { border: none; }
+.mob-cta {
+  margin-top: 14px; padding: 13px !important; background: var(--acc) !important;
+  color: #fff !important; text-align: center;
+  border-radius: var(--r2); font-weight: 700 !important;
+  border: none !important;
+}
+
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .nav-mob-btn { display: block; }
+}
+
+/* ══════════════════════════════════════════
+   FOOTER
+══════════════════════════════════════════ */
+.footer {
+  background: var(--surf); padding: 48px 20px 32px;
+  border-top: 1px solid var(--bdr);
+}
+.footer-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; flex-direction: column; align-items: center; gap: 20px;
+  text-align: center;
+}
+.footer-links {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 12px 20px;
+}
+.footer-links a {
+  font-size: 0.875rem; font-weight: 500;
+  color: var(--txt2); text-decoration: none;
+  transition: color 0.15s;
+}
+.footer-links a:hover { color: var(--acc); }
+.footer-copy { font-size: 0.82rem; color: var(--txt3); }
+.footer-note {
+  font-size: 0.78rem; color: var(--txt3); max-width: 420px;
+  line-height: 1.6;
+}
+.footer-about {
+  display: flex; flex-direction: column; gap: 14px;
+  max-width: 560px;
+}
+.footer-about .footer-note { max-width: none; }
+.footer-about .footer-note strong {
+  color: var(--txt2); font-weight: 600;
+}
+.footer-feedback {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 0.82rem; font-weight: 500; color: var(--txt2);
+  text-decoration: none; padding: 7px 14px;
+  border: 1px solid var(--bdr); border-radius: 999px;
+  transition: all 0.18s var(--ease);
+}
+.footer-feedback:hover {
+  color: var(--acc); border-color: var(--acc); background: var(--acc-light);
+}
+.footer-feedback svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+
+/* ══════════════════════════════════════════
+   PRIVACY PAGE
+══════════════════════════════════════════ */
+.policy {
+  max-width: 760px; margin: 0 auto; padding: 56px 20px 72px;
+}
+.policy-kicker {
+  display: inline-block; font-size: 0.78rem; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--acc);
+  margin-bottom: 12px;
+}
+.policy h1 {
+  font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800;
+  font-size: clamp(2rem, 5.5vw, 3rem); letter-spacing: -0.03em;
+  line-height: 1.1; margin-bottom: 14px; color: var(--txt);
+}
+.policy-updated { font-size: 0.88rem; color: var(--txt3); margin-bottom: 28px; }
+.policy-lead {
+  font-size: 1.05rem; color: var(--txt2); line-height: 1.75;
+  padding: 18px 20px; background: var(--surf); border: 1px solid var(--bdr);
+  border-left: 4px solid var(--acc); border-radius: var(--r2);
+  margin-bottom: 36px;
+}
+.policy h2 {
+  font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800;
+  font-size: 1.35rem; letter-spacing: -0.02em; line-height: 1.25;
+  margin: 40px 0 12px; color: var(--txt);
+}
+.policy p { color: var(--txt2); line-height: 1.75; margin-bottom: 14px; }
+.policy ul { margin: 0 0 14px 1.2rem; color: var(--txt2); }
+.policy li { line-height: 1.7; margin-bottom: 8px; }
+.policy strong { color: var(--txt); font-weight: 600; }
+.policy a { color: var(--acc); text-underline-offset: 3px; }
+.policy a:hover { color: var(--acc2); }
+.policy :focus-visible, .footer a:focus-visible, .nav a:focus-visible {
+  outline: 2px solid var(--acc); outline-offset: 2px; border-radius: 4px;
+}
+.footer-links a[aria-current="page"] { color: var(--acc); }
+</style>
+<!-- Google Analytics: dataLayer + gtag() are defined immediately so no events
+     are ever dropped, but the actual ~155KB gtag.js payload is only requested
+     after the window has finished loading (plus a short idle delay), so it
+     never competes with the initial render/interactivity budget. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XCYMK6396B');
+
+  function loadGtagScript() {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-XCYMK6396B';
+    document.head.appendChild(s);
+  }
+  if (document.readyState === 'complete') {
+    loadGtagScript();
+  } else {
+    window.addEventListener('load', function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadGtagScript, { timeout: 3000 });
+      } else {
+        setTimeout(loadGtagScript, 1500);
+      }
+    });
+  }
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "xm5qz0y2p6");
+</script>
+</head>
+<body>
+
+<div class="bg-mesh" aria-hidden="true"></div>
+
+<!-- ═══════════════════════════════
+     NAV
+═══════════════════════════════ -->
+<header class="nav" role="banner">
+  <div class="nav-inner">
+    <a class="logo" href="./tracker.html" aria-label="UPSC A2Z — Open Tracker">
+      <div class="logo-icon" aria-hidden="true">📋</div>
+      <div class="logo-txt">UPSC <span>A2Z</span></div>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-links" role="list">
+        <li><a href="./tracker.html">Dashboard</a></li>
+        <li><a href="./PYQ/index.html">PYQ Hub</a></li>
+        <li><a href="./test/">Official Papers</a></li>
+        <li><a href="./index.html#subjects">Syllabus</a></li>
+        <li><a href="./index.html#features">Features</a></li>
+      </ul>
+    </nav>
+
+    <a href="./tracker.html" class="nav-cta" aria-label="Start using UPSC Tracker for free">Start Free →</a>
+
+    <button
+      class="nav-mob-btn"
+      onclick="document.getElementById('mob').classList.toggle('open')"
+      aria-label="Toggle mobile menu"
+      aria-controls="mob"
+      aria-expanded="false"
+    >☰</button>
+  </div>
+
+  <nav class="mob-menu" id="mob" aria-label="Mobile navigation">
+    <a href="./tracker.html">Topic Tracker</a>
+    <a href="./PYQ/index.html">PYQ Hub</a>
+    <a href="./test/">Official Papers 📄</a>
+    <a href="./index.html#subjects">Syllabus</a>
+    <a href="./index.html#features">Features</a>
+   <a href="./index.html#faq">FAQ</a>
+   <a href="./tracker.html" class="mob-cta">Start Free Tracker →</a>
+  </nav>
+</header>
+
+<main id="main-content">
+  <article class="policy">
+
+    <span class="policy-kicker">Privacy</span>
+    <h1>Privacy Policy</h1>
+    <p class="policy-updated">Last updated: 15 October 2026</p>
+
+    <p class="policy-lead">
+      UPSC A2Z is free to use, and you don't need an account. If you choose to sign in,
+      we save your study progress so it follows you across devices. This page explains,
+      in plain words, what we keep, why, and how to get it deleted.
+    </p>
+
+    <h2>What we collect</h2>
+    <p><strong>If you don't sign in</strong>, we don't collect anything about you ourselves.
+      Your progress stays in your own browser (see "Cookies and local storage" below).</p>
+    <p><strong>If you sign in</strong>, we collect:</p>
+    <ul>
+      <li>Your <strong>email address and name</strong>, taken from your Google account if you
+        use "Sign in with Google", or the email you signed up with.</li>
+      <li>Your <strong>study data</strong>: test scores, attempt history, topic progress,
+        and the place you last visited.</li>
+    </ul>
+    <p><strong>For everyone</strong>, the site also uses basic analytics:</p>
+    <ul>
+      <li><strong>Google Analytics</strong> counts visits and shows which pages are popular.</li>
+      <li><strong>Microsoft Clarity</strong> shows us how people use pages, such as where they
+        click and scroll, so we can fix confusing parts.</li>
+    </ul>
+    <p>These two services may set their own cookies and collect things like your device type,
+      browser, approximate location and the pages you view. They are run by Google and
+      Microsoft under their own privacy policies.</p>
+
+    <h2>Why we collect it</h2>
+    <ul>
+      <li>To <strong>sync your progress</strong> across your phone, laptop and other devices.</li>
+      <li>To show you a <strong>personal dashboard</strong> of your scores and progress.</li>
+      <li>To <strong>suggest what to study next</strong>, based on your progress and results.</li>
+      <li>Analytics help us understand overall usage and improve the site.</li>
+    </ul>
+
+    <h2>Where it is stored</h2>
+    <p>Your account and study data are stored with <strong>Supabase</strong>, a database
+      provider. Signing in with Google is handled by <strong>Google</strong>. We never see
+      your Google password.</p>
+
+    <h2>What we don't do</h2>
+    <ul>
+      <li>We <strong>do not sell</strong> your data.</li>
+      <li>We <strong>do not show ads</strong> based on your data.</li>
+      <li>Logging in is <strong>optional</strong>. The site works without it.</li>
+    </ul>
+
+    <h2>Cookies and local storage</h2>
+    <p>The site uses your browser's local storage to save your progress, such as completed
+      topics, revision flags and quiz scores, on your own device. If you clear your browser
+      data, that saved progress can be lost unless you are signed in and it has been synced.
+      Google Analytics and Microsoft Clarity may also use cookies, as described above.
+      You can block or delete cookies in your browser settings.</p>
+
+    <h2>Deleting your data</h2>
+    <p>You can ask us to delete your account and all the data linked to it. Email us at
+      <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a> from the address you signed in with,
+      and tell us you want your account deleted.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change how we handle your data, we will update this page and change the
+      "Last updated" date at the top.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy? Email
+      <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>.</p>
+
+  </article>
+</main>
+
+<!-- ═══════════════════════════════
+     FOOTER
+═══════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-inner">
+
+    <nav class="footer-links" aria-label="Subject quick links">
+      <a href="./topics/ancient-history-upsc.html">Ancient History</a>
+      <a href="./topics/indian-polity-upsc.html">Indian Polity</a>
+      <a href="./topics/indian-economy-upsc.html">Indian Economy</a>
+      <a href="./topics/environment-ecology-upsc.html">Environment &amp; Ecology</a>
+      <a href="./topics/science-technology-upsc.html">Science &amp; Tech</a>
+      <a href="./PYQ/index.html">PYQ Bank</a>
+      <a href="./tracker.html">Topic Tracker</a>
+      <a href="./privacy.html" aria-current="page">Privacy</a>
+    </nav>
+
+    <a class="footer-feedback" href="https://www.instagram.com/upsca2ztracker?igsh=MW9lNWcyMDd1dWxwOQ==" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+      Found a bug or have a suggestion? Message us
+    </a>
+
+    <p class="footer-copy">© 2026 UPSC A2Z · Built for aspirants · Free forever</p>
+  </div>
+</footer>
+
+<script>
+/* ── MOBILE MENU ARIA ── */
+const mobBtn = document.querySelector('.nav-mob-btn');
+const mobMenu = document.getElementById('mob');
+if (mobBtn && mobMenu) {
+  mobBtn.addEventListener('click', () => {
+    const open = mobMenu.classList.contains('open');
+    mobBtn.setAttribute('aria-expanded', String(!open));
+  });
+  /* close on outside click */
+  document.addEventListener('click', e => {
+    if (!mobMenu.contains(e.target) && !mobBtn.contains(e.target)) {
+      mobMenu.classList.remove('open');
+      mobBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
+</script>
+</body>
+</html>

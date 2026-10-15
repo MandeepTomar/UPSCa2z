@@ -1349,6 +1349,20 @@ body {
 .qm-rb-val.c-red   { color: var(--acc);   }
 .qm-rb-val.c-blue  { color: var(--blue);  }
 
+
+/* ─────────── SITE FOOTER (privacy link) ─────────── */
+.site-foot {
+  background: var(--surf); border-top: 1px solid var(--bdr);
+  padding: 22px 20px; margin-top: 32px;
+}
+.site-foot-inner {
+  max-width: 1300px; margin: 0 auto;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 8px 20px; font-size: .82rem; color: var(--txt2);
+}
+.site-foot a { color: var(--txt2); text-decoration: none; font-weight: 500; transition: color .15s; }
+.site-foot a:hover { color: var(--acc); }
+.site-foot-copy { color: var(--txt2); }
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XCYMK6396B"></script>
@@ -1596,6 +1610,16 @@ body {
   </div>
 
 </div>
+
+<!-- SITE FOOTER -->
+<footer class="site-foot" role="contentinfo">
+  <div class="site-foot-inner">
+    <a href="index.html">Home</a>
+    <a href="PYQ/index.html">PYQ Hub</a>
+    <a href="privacy.html">Privacy</a>
+    <span class="site-foot-copy">© 2026 UPSC A2Z · Built for aspirants · Free forever</span>
+  </div>
+</footer>
 
 <!-- BOTTOM NAV (mobile only — hidden on desktop via CSS) -->
 <nav class="mob-nav" id="mob-nav" aria-label="Main navigation">
