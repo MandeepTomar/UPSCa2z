@@ -93,16 +93,20 @@
 
     signInGoogle: function () {
       return getClient().then(function (c) {
-        return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + '/student-dashboard.html' } });
+        return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: new URL('student-dashboard.html', location.href).href } });
       });
     },
     signInEmail: function (email) {
       return getClient().then(function (c) {
-        return c.auth.signInWithOtp({ email: email, options: { emailRedirectTo: location.origin + '/student-dashboard.html' } });
+        return c.auth.signInWithOtp({ email: email, options: { emailRedirectTo: new URL('student-dashboard.html', location.href).href } });
       });
     },
     signOut: function () {
-      return getClient().then(function (c) { return c && c.auth.signOut(); });
+      return getClient().then(function (c) { return c && c.auth.signOut(); }).then(function (r) {
+        // Drop attempts already mirrored to the account; keep unsynced ones so nothing is lost.
+        writeLocal(readLocal().filter(function (a) { return !a.synced; }));
+        return r;
+      });
     }
   };
   window.U2Z = U2Z;

@@ -19,6 +19,7 @@ create table if not exists public.test_attempts (
 create index if not exists test_attempts_user_created on public.test_attempts (user_id, created_at desc);
 
 alter table public.test_attempts enable row level security;
+grant select, insert, update, delete on public.test_attempts to authenticated, service_role;
 create policy "own select" on public.test_attempts for select using (user_id = auth.uid());
 create policy "own insert" on public.test_attempts for insert with check (user_id = auth.uid());
 create policy "own update" on public.test_attempts for update using (user_id = auth.uid()) with check (user_id = auth.uid());
