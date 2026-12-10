@@ -926,6 +926,9 @@
   </div>
 </div>
 
+<script>window.U2Z_BASE='../';</script>
+<script src="../assets/supabase-config.js"></script>
+<script src="../assets/auth.js"></script>
 <script>
 // ============================================================
 // STATE — single source of truth
@@ -1082,6 +1085,7 @@ async function init() {
 
       State.timeRemaining = data.duration;
     }
+    State.fullTime = State.timeRemaining;
 
     // Hide loading, show intro
     setTimeout(() => {
@@ -1480,6 +1484,19 @@ function submitTest(autoSubmit = false) {
       }
     });
   }
+
+  // Save attempt locally (and to the account, if signed in) for the student dashboard.
+  try {
+    if (window.U2Z) U2Z.addAttempt({
+      test_key: State.saveKeyId,
+      title: document.getElementById('results-title').textContent,
+      mode: State.mode,
+      test_url: location.pathname.replace(/^.*\/test\//, '/test/') + location.search,
+      score, max_score: State.totalMarks || 200, correct, wrong, skipped: skip, accuracy,
+      time_taken: Math.max(0, (State.fullTime || 0) - State.timeRemaining),
+      subject_breakdown: subjectMap
+    });
+  } catch (e) {}
 
   showResults(score, correct, wrong, skip, accuracy, subjectMap);
 }

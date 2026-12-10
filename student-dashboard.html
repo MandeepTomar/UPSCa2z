@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>My Results | UPSC A2Z</title>
+<meta name="robots" content="noindex, follow"/>
+<meta name="theme-color" content="#f1f5f9"/>
+<link rel="canonical" href="https://upsca2z.com/student-dashboard.html"/>
+<link rel="icon" type="image/x-icon" href="/favicon.ico"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"/>
+<style>
+:root{--acc:#1a56db;--imp:#b45309;--bg:#f1f5f9;--card:#fff;--tx:#0f172a;--mut:#64748b;--bd:#e2e8f0;--ok:#15803d;--bad:#b91c1c}
+*{box-sizing:border-box;margin:0}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5}
+h1,h2,h3{font-family:'Bricolage Grotesque','IBM Plex Sans',sans-serif}
+.top{background:#fff;border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:5}
+.top-in{max-width:960px;margin:auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.15rem;color:var(--tx);text-decoration:none}
+.logo span{color:var(--acc)}
+.who{display:flex;align-items:center;gap:10px;font-size:.85rem;color:var(--mut)}
+main{max-width:960px;margin:auto;padding:20px 16px 60px}
+h1{font-size:1.6rem;margin-bottom:4px}
+.sub{color:var(--mut);font-size:.92rem;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin-bottom:16px}
+.btn{font:inherit;font-weight:600;font-size:.9rem;border:1px solid var(--bd);background:#fff;color:var(--tx);padding:9px 14px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.signin{border-left:4px solid var(--imp)}
+.signin h2{font-size:1.05rem;margin-bottom:4px}
+.signin p{font-size:.9rem;color:var(--mut);margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row input{font:inherit;padding:9px 12px;border:1px solid var(--bd);border-radius:8px;min-width:220px;flex:1}
+.msg{font-size:.85rem;margin-top:8px;color:var(--mut)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px}
+.stat b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:1.6rem}
+.stat small{color:var(--mut);font-size:.8rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:720px){.grid2{grid-template-columns:1fr}}
+h2.sec{font-size:1.05rem;margin-bottom:10px}
+.bar{display:flex;align-items:center;gap:8px;font-size:.85rem;margin:7px 0}
+.bar .n{flex:0 0 38%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .t{flex:1;height:8px;background:var(--bd);border-radius:4px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--acc)}
+.bar .t i.low{background:var(--bad)}
+.bar .p{flex:0 0 40px;text-align:right;color:var(--mut)}
+.att{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--bd);flex-wrap:wrap}
+.att:first-of-type{border-top:0}
+.att h3{font-size:.98rem}
+.att .meta{font-size:.8rem;color:var(--mut)}
+.att .sc{text-align:right}
+.att .sc b{font-size:1.1rem}
+.pill{font-size:.7rem;font-weight:600;padding:2px 8px;border-radius:99px;background:#eef2ff;color:var(--acc);margin-left:6px}
+.empty{color:var(--mut);font-size:.92rem;padding:8px 0}
+svg text{font-family:'IBM Plex Sans',sans-serif}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="logo" href="./index.html">UPSC <span>A2Z</span></a>
+  <div class="who" id="who"></div>
+</div></header>
+
+<main>
+  <h1>My Results</h1>
+  <p class="sub" id="sub">Your test attempts, scores and weak areas.</p>
+
+  <section class="card signin" id="signin" hidden>
+    <h2>Optional: sign in to keep your results across devices</h2>
+    <p>Everything works without an account. Signing in just backs up your results and lets you open them on any device.</p>
+    <div class="row">
+      <button class="btn pri" id="g-btn">Continue with Google</button>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <input type="email" id="em" placeholder="or enter your email for a sign-in link" autocomplete="email"/>
+      <button class="btn" id="em-btn">Email me a link</button>
+    </div>
+    <div class="msg" id="auth-msg"></div>
+  </section>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="grid2">
+    <section class="card"><h2 class="sec">Accuracy trend</h2><div id="trend"></div></section>
+    <section class="card"><h2 class="sec">Weakest subjects <small style="font-weight:400;color:var(--mut)">(full papers)</small></h2><div id="weak"></div></section>
+  </div>
+
+  <section class="card"><h2 class="sec">Attempt history</h2><div id="list"></div></section>
+</main>
+
+<script src="./assets/supabase-config.js"></script>
+<script src="./assets/auth.js"></script>
+<script>
+(function(){
+  var $ = function(id){return document.getElementById(id)};
+  var esc = function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+
+  function merge(local, remote){
+    var m = {}; local.forEach(function(a){m[a.id]=a}); remote.forEach(function(a){m[a.id]=a});
+    return Object.keys(m).map(function(k){return m[k]}).sort(function(a,b){return new Date(b.created_at)-new Date(a.created_at)});
+  }
+  function fmtTime(s){ if(!s) return '–'; var m=Math.round(s/60); return m>=60? Math.floor(m/60)+'h '+(m%60)+'m' : m+' min'; }
+  function fmtDate(d){ return new Date(d).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}); }
+
+  function render(a){
+    // stats
+    var n=a.length;
+    var avg=n? Math.round(a.reduce(function(s,x){return s+x.accuracy},0)/n):0;
+    var best=n? a.reduce(function(b,x){return (x.score/x.max_score)>(b.score/b.max_score)?x:b},a[0]):null;
+    $('stats').innerHTML =
+      '<div class="stat"><b>'+n+'</b><small>Tests taken</small></div>'+
+      '<div class="stat"><b>'+(n?avg+'%':'–')+'</b><small>Avg accuracy</small></div>'+
+      '<div class="stat"><b>'+(best?(+best.score)+'/'+(+best.max_score):'–')+'</b><small>Best score</small></div>';
+
+    // trend (oldest → newest, last 20)
+    var t=a.slice(0,20).reverse();
+    if(t.length<2){ $('trend').innerHTML='<p class="empty">Take at least 2 tests to see your trend.</p>'; }
+    else{
+      var W=420,H=140,P=24,step=(W-2*P)/(t.length-1);
+      var pts=t.map(function(x,i){return [P+i*step, H-P-(x.accuracy/100)*(H-2*P)]});
+      $('trend').innerHTML='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Accuracy over your last '+t.length+' tests">'+
+        '<line x1="'+P+'" y1="'+(H-P)+'" x2="'+(W-P)+'" y2="'+(H-P)+'" stroke="#e2e8f0"/>'+
+        '<polyline fill="none" stroke="#1a56db" stroke-width="2.5" points="'+pts.map(function(p){return p.join(',')}).join(' ')+'"/>'+
+        pts.map(function(p,i){return '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="3.5" fill="#1a56db"><title>'+esc(t[i].title)+' — '+t[i].accuracy+'%</title></circle>'}).join('')+
+        '<text x="'+P+'" y="12" font-size="10" fill="#64748b">100%</text><text x="'+P+'" y="'+(H-8)+'" font-size="10" fill="#64748b">0%</text></svg>';
+    }
+
+    // weak subjects
+    var agg={};
+    a.forEach(function(x){
+      var sb=x.subject_breakdown||{};
+      Object.keys(sb).forEach(function(k){
+        var d=sb[k]; if(!d||!d.total) return;
+        agg[k]=agg[k]||{total:0,correct:0}; agg[k].total+=d.total; agg[k].correct+=d.correct;
+      });
+    });
+    var subs=Object.keys(agg).map(function(k){return {n:k,p:Math.round(agg[k].correct/agg[k].total*100)}}).sort(function(x,y){return x.p-y.p}).slice(0,6);
+    $('weak').innerHTML = subs.length? subs.map(function(s){
+      return '<div class="bar"><span class="n">'+esc(s.n)+'</span><span class="t"><i class="'+(s.p<40?'low':'')+'" style="width:'+s.p+'%"></i></span><span class="p">'+s.p+'%</span></div>';
+    }).join('') : '<p class="empty">Attempt a full official paper to see subject-wise strengths.</p>';
+
+    // history
+    $('list').innerHTML = n? a.slice(0,50).map(function(x){
+      var link = x.test_url ? '<a class="btn" style="padding:5px 10px;font-size:.8rem;margin-top:6px" href="'+esc(x.test_url)+'">Retake</a>' : '';
+      return '<div class="att"><div><h3>'+esc(x.title||x.test_key)+(x.mode==='practice'?'<span class="pill">Topic</span>':'')+'</h3>'+
+        '<div class="meta">'+fmtDate(x.created_at)+' · '+fmtTime(x.time_taken)+' · ✔ '+x.correct+' ✘ '+x.wrong+' – '+x.skipped+'</div>'+link+'</div>'+
+        '<div class="sc"><b>'+(+x.score)+'<span style="font-weight:400;color:var(--mut)">/'+(+x.max_score)+'</span></b><div class="meta">'+x.accuracy+'% accuracy</div></div></div>';
+    }).join('') : '<p class="empty">No attempts yet. <a href="./test/" style="color:var(--acc)">Take a test</a> and your marks will show up here.</p>';
+  }
+
+  function showWho(user){
+    if(user){
+      $('who').innerHTML='<span>'+esc(user.email)+'</span><button class="btn" id="out">Sign out</button>';
+      $('out').onclick=function(){U2Z.signOut().then(function(){location.reload()})};
+      $('signin').hidden=true;
+      $('sub').textContent='Synced to your account.';
+    }else{
+      $('signin').hidden=false;
+      $('sub').textContent='Showing results saved on this device.';
+      if(!U2Z.configured){
+        $('g-btn').disabled=true; $('em-btn').disabled=true;
+        $('auth-msg').textContent='Sign-in is not enabled yet.';
+      }
+    }
+  }
+
+  $('g-btn').onclick=function(){U2Z.signInGoogle()};
+  $('em-btn').onclick=function(){
+    var v=$('em').value.trim();
+    if(!/^\S+@\S+\.\S+$/.test(v)){ $('auth-msg').textContent='Enter a valid email.'; return; }
+    $('em-btn').disabled=true;
+    U2Z.signInEmail(v).then(function(r){
+      $('auth-msg').textContent = r.error ? 'Could not send link: '+r.error.message : 'Check your inbox for the sign-in link.';
+      $('em-btn').disabled=false;
+    });
+  };
+
+  // boot: show local data instantly, then upgrade with account data
+  render(U2Z.localAttempts());
+  if(!U2Z.configured){ showWho(null); return; }
+  U2Z.getUser().then(function(user){
+    showWho(user);
+    if(!user) return;
+    return U2Z.sync().then(function(){return U2Z.fetchRemote()}).then(function(remote){
+      render(merge(U2Z.localAttempts(), remote));
+    });
+  }).catch(function(){ $('sub').textContent='Could not reach your account right now — showing results saved on this device.'; });
+})();
+</script>
+</body>
+</html>
