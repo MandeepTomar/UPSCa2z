@@ -880,9 +880,14 @@
 
     <button class="results-review-btn" onclick="startReview()">📖 Review All Answers</button>
     <button class="results-review-btn outline" onclick="retakeTest()">🔄 Retake Test</button>
+    <button class="results-review-btn outline" onclick="location.href='../student-dashboard.html'">📊 My Results</button>
+    <button class="results-review-btn outline" onclick="location.href='../index.html'">🏠 Back to Home</button>
   </div>
 </div>
 
+<script>window.U2Z_BASE="../";</script>
+<script src="../assets/supabase-config.js"></script>
+<script src="../assets/auth.js"></script>
 <script>
 // ============================================================
 // STATE — single source of truth
@@ -896,6 +901,7 @@ const State = {
   visited: new Set(),
   currentQ: 0,
   timeRemaining: 7200,
+  duration: 7200,
   timerInterval: null,
   submitted: false,
   reviewMode: false,
@@ -983,6 +989,7 @@ async function init() {
     document.title = `UPSC Prelims ${data.year} Mock Test – UPSC A2Z`;
 
     State.timeRemaining = data.duration;
+    State.duration = data.duration;
 
     // Hide loading, show intro
     setTimeout(() => {
@@ -1376,6 +1383,7 @@ function submitTest(autoSubmit = false) {
   });
 
   showResults(score, correct, wrong, skip, accuracy, subjectMap);
+  try { if (window.U2Z) U2Z.addAttempt({ test_key: 'year:' + State.year, title: 'UPSC Prelims ' + State.year + ' — ' + State.paper, mode: null, test_url: location.pathname, score: score, max_score: State.questions.length * State.markingScheme.correct, correct: correct, wrong: wrong, skipped: skip, accuracy: accuracy, time_taken: Math.max(0, Math.round((State.duration || 7200) - State.timeRemaining)), subject_breakdown: subjectMap }); } catch (e) {}
 }
 
 function showResults(score, correct, wrong, skip, accuracy, subjectMap) {
@@ -1463,7 +1471,7 @@ function retakeTest() {
   State.currentQ = 0;
   State.submitted = false;
   State.reviewMode = false;
-  State.timeRemaining = 7200;
+  State.timeRemaining = State.duration || 7200;
   document.getElementById('results-screen').style.display = 'none';
   document.getElementById('review-banner').style.display = 'none';
   const submitBtn = document.querySelector('.btn-submit-top');
