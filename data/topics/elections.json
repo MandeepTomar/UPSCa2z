@@ -256,7 +256,7 @@
       "year": 1995
     },
     {
-      "question": "92. Which of the following political parties is/are national political parties?\nI. Muslim League\nII. Revolutionary Socialist Party\nIII. All India Forward Block\nIV. Peasants and Workers Party of India\nChoose the correct answer from the codes given below:",
+      "question": "Which of the following political parties is/are national political parties?\nI. Muslim League\nII. Revolutionary Socialist Party\nIII. All India Forward Block\nIV. Peasants and Workers Party of India\nChoose the correct answer from the codes given below:",
       "options": [
         "I, II and III",
         "II and IV",
@@ -268,7 +268,7 @@
       "year": 1995
     },
     {
-      "question": "99. If in an election to a State Legislative Assembly the candidate who is declared elected loses his deposit, it means that",
+      "question": "If in an election to a State Legislative Assembly the candidate who is declared elected loses his deposit, it means that",
       "options": [
         "the polling was very poor",
         "the election was for a multi-member constituency",

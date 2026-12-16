@@ -55,6 +55,25 @@ main{max-width:1100px;margin:auto;padding:24px 20px 70px}
 .hero-r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .streak{display:flex;align-items:center;gap:8px;background:#fff7ed;border:1px solid #fed7aa;color:var(--amber);padding:7px 14px;border-radius:99px;font-weight:700;font-size:.9rem}
 .streak small{font-weight:500;color:var(--txt3)}
+.streak.risk{background:#fef2f2;border-color:#fecaca;color:var(--acc)}
+.sk-top{display:flex;align-items:center;gap:14px}
+.sk-flame{font-size:2.6rem;line-height:1;filter:grayscale(1);opacity:.45}
+.sk-flame.on{filter:none;opacity:1}
+.sk-num{font:800 2.4rem 'Bricolage Grotesque',sans-serif;line-height:1;letter-spacing:-.03em}
+.sk-lbl{font-size:.85rem;color:var(--txt3)}
+.sk-msg{margin:12px 0;padding:9px 12px;border-radius:var(--r2);font-size:.88rem;background:var(--surf2);color:var(--txt2)}
+.sk-msg.ok{background:#ecfdf3;color:var(--green)}.sk-msg.risk{background:#fef2f2;color:var(--acc)}
+.wk{display:flex;gap:8px;margin:12px 0}
+.wk div{flex:1;text-align:center;font-size:.7rem;color:var(--txt3);font-weight:600}
+.wk i{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;max-width:38px;margin:4px auto 0;border-radius:50%;background:var(--surf2);font-style:normal;font-size:.9rem}
+.wk .done i{background:var(--acc);color:#fff}.wk .frozen i{background:#dbeafe}.wk .today i{border:2px dashed var(--acc)}
+.prog{height:8px;background:var(--surf2);border-radius:4px;overflow:hidden;margin:6px 0}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#f59e0b,var(--acc));border-radius:4px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.badge{font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--surf2);color:var(--txt3);border:1px dashed var(--bdr2)}
+.badge.on{background:#fff7ed;color:var(--amber);border:1px solid #fed7aa}
+.hm-sum{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;color:var(--txt3);margin-bottom:10px}
+.hm-sum b{color:var(--txt);font-family:'Bricolage Grotesque',sans-serif;font-size:1.05rem}
 /* sign in */
 .signin{border-left:4px solid var(--amber);margin-bottom:16px}
 .signin h2{margin-bottom:4px}.signin p{font-size:.9rem;color:var(--txt3);margin-bottom:12px}
@@ -144,10 +163,11 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
 
   <div class="stats" id="stats"></div>
 
-  <div class="g g3">
+  <div class="g g2">
+    <section class="card" id="streak-card"></section>
     <section class="card"><h2>Weekly goal <select id="goal" aria-label="Tests per week"></select></h2><div id="ring"></div></section>
-    <section class="card"><h2>Activity <small>last 6 months</small></h2><div id="heat"></div></section>
   </div>
+  <section class="card" style="margin-bottom:16px"><h2>Activity <small>last 12 months</small></h2><div id="heat"></div></section>
 
   <div class="g g2">
     <section class="card"><h2>Progress <span class="tabs"><button class="tab on" data-m="score">Score %</button><button class="tab" data-m="accuracy">Accuracy</button></span></h2><div id="trend"></div></section>
@@ -164,6 +184,7 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
 
 <script src="./assets/supabase-config.js"></script>
 <script src="./assets/auth.js"></script>
+<script src="./assets/streak.js"></script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -184,15 +205,10 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
   function merge(local,remote){var m={};local.forEach(function(a){m[a.id]=a});remote.forEach(function(a){m[a.id]=a});
     return Object.keys(m).map(function(k){return m[k]}).sort(function(a,b){return new Date(b.created_at)-new Date(a.created_at)})}
 
-  function streaks(a){
-    var days={};a.forEach(function(x){days[dnum(x.created_at)]=1});
-    var ds=Object.keys(days).map(Number).sort(function(x,y){return x-y});
-    var longest=0,run=0,prev=null;
-    ds.forEach(function(d){run=(prev!==null&&d===prev+1)?run+1:1;prev=d;if(run>longest)longest=run});
-    var t=dnum(new Date()),cur=0,d=days[t]?t:t-1;
-    while(days[d]){cur++;d--}
-    return {cur:cur,longest:longest,days:days,today:!!days[t]};
-  }
+  var remoteDays=[];
+  function allDays(a){return (U2Z.localDays?U2Z.localDays():[]).concat(remoteDays,a.map(function(x){return dnum(x.created_at)}))}
+  function streaks(a){return U2ZStreak.compute(allDays(a),dnum(new Date()))}
+  function hm(ms){var m=Math.max(0,Math.floor(ms/6e4));return Math.floor(m/60)+'h '+(m%60)+'m'}
 
   function renderStats(a,st){
     var n=a.length,done=a.reduce(function(s,x){return s+num(x.correct)+num(x.wrong)},0),secs=a.reduce(function(s,x){return s+num(x.time_taken)},0);
@@ -201,7 +217,8 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
     var spq=(done&&secs)?Math.round(secs/done)+'s':'–';
     var box=function(v,l){return '<div class="stat"><b>'+v+'</b><small>'+l+'</small></div>'};
     $('stats').innerHTML=box(n,'Tests taken')+box(n?avg+'%':'–','Avg accuracy')+box(n?best+'%':'–','Best score')+box(done,'Questions answered')+box(fmtTime(secs),'Time practised')+box(spq,'Avg time / question');
-    $('streak').innerHTML='🔥 '+st.cur+'-day streak <small>best '+st.longest+'</small>';
+    $('streak').className='streak'+(st.atRisk?' risk':'');
+    $('streak').innerHTML='🔥 '+st.current+'-day streak'+(st.freezes?' <small>❄️ '+st.freezes+'</small>':'')+(st.atRisk?' <small>· '+hm(U2ZStreak.msLeftToday())+' left</small>':'');
   }
 
   function renderGoal(a){
@@ -210,16 +227,31 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
     $('ring').innerHTML='<div class="ring"><svg width="84" height="84" viewBox="0 0 84 84" role="img" aria-label="'+c+' of '+goal+' tests this week"><circle cx="42" cy="42" r="'+R+'" fill="none" stroke="#f2ede0" stroke-width="9"/><circle cx="42" cy="42" r="'+R+'" fill="none" stroke="'+(c>=goal?'#1e6b32':'#c0392b')+'" stroke-width="9" stroke-linecap="round" stroke-dasharray="'+(C*p)+' '+C+'" transform="rotate(-90 42 42)"/><text x="42" y="48" text-anchor="middle" font-size="18" font-weight="800" fill="#18150f">'+c+'/'+goal+'</text></svg><div class="ring-t"><b>'+(c>=goal?'Goal hit! 🎉':(goal-c)+' to go')+'</b><br>tests this week (Mon–Sun)</div></div>';
   }
 
+  function renderStreakCard(st){
+    var M=U2ZStreak.MILESTONES,today=dnum(new Date()),wk=U2ZStreak.week(st,today),msg;
+    if(st.activeToday)msg='<div class="sk-msg ok">✅ Done for today — your streak is safe. See you tomorrow!</div>';
+    else if(st.atRisk)msg='<div class="sk-msg risk">⏳ <b>'+hm(U2ZStreak.msLeftToday())+'</b> left today to keep your '+st.current+'-day streak. One test is enough.</div>';
+    else msg='<div class="sk-msg">Take a test today to start a new streak.</div>';
+    var prog=st.next?'<div class="sk-lbl">Next badge: <b>'+st.next+' days</b> · '+(st.next-st.current)+' to go</div><div class="prog"><i style="width:'+Math.min(100,Math.round((st.current-st.prev)/(st.next-st.prev)*100))+'%"></i></div>':'<div class="sk-lbl">🏆 Every badge unlocked. Legend.</div>';
+    $('streak-card').innerHTML='<h2>Daily streak <small>resets at midnight (your time)</small></h2>'+
+      '<div class="sk-top"><div class="sk-flame'+(st.current?' on':'')+'">🔥</div><div><div class="sk-num">'+st.current+'</div><div class="sk-lbl">day streak · best '+st.longest+' · '+st.totalDays+' active days</div></div></div>'+msg+
+      '<div class="wk">'+wk.map(function(d){return '<div class="'+d.state+'">'+d.label+'<i>'+(d.state==='done'?'✓':d.state==='frozen'?'❄️':'')+'</i></div>'}).join('')+'</div>'+prog+
+      '<div class="sk-lbl" style="margin-top:8px" title="Do 7 days in a row to earn a freeze (max 2). A freeze is spent automatically if you miss a day.">❄️ Streak freezes: <b>'+st.freezes+'</b>/2 — earn one every 7 days in a row; it auto-saves a missed day.</div>'+
+      '<div class="badges">'+M.slice(0,8).map(function(m){return '<span class="badge'+(st.longest>=m?' on':'')+'">'+(st.longest>=m?'🏅 ':'🔒 ')+m+'d</span>'}).join('')+'</div>';
+  }
+
   function renderHeat(st){
-    var W=27,t=new Date(),today=dnum(t),start=today-(W-1)*7-t.getDay(),h='';
-    var cnt={};
+    var W=53,t=new Date(),today=dnum(t),start=today-(W-1)*7-t.getDay(),h='',cnt={},year=0;
     data.forEach(function(x){var k=dnum(x.created_at);cnt[k]=(cnt[k]||0)+1});
+    Object.keys(st.set).forEach(function(k){if(!cnt[k])cnt[k]=1});
     for(var d=start;d<start+W*7;d++){
-      var c=cnt[d]||0,label=new Date(d*864e5).toLocaleDateString('en-IN',{timeZone:'UTC',day:'numeric',month:'short'})+': '+c+' test'+(c===1?'':'s');
+      var c=cnt[d]||0;if(d<=today)year+=c;
+      var label=new Date(d*864e5).toLocaleDateString('en-IN',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'})+': '+(c?c+' test'+(c===1?'':'s'):'no tests')+(st.frozen[d]?' (streak freeze used)':'');
       h+='<i class="'+(d>today?'fut':c>=3?'l3':c===2?'l2':c===1?'l1':'')+'" title="'+label+'"></i>';
     }
-    $('heat').innerHTML='<div class="hm-wrap"><div class="hm">'+h+'</div></div><div class="legend">Less <i></i><i style="background:#f5b7b1"></i><i style="background:#e0685b"></i><i style="background:#a93226"></i> More</div>';
-    var w=$('heat').firstChild;w.scrollLeft=w.scrollWidth;
+    $('heat').innerHTML='<div class="hm-sum"><span><b>'+year+'</b> tests in the last year</span><span><b>'+st.totalDays+'</b> active days</span><span>Max streak <b>'+st.longest+'</b></span><span>Current streak <b>'+st.current+'</b></span></div>'+
+      '<div class="hm-wrap"><div class="hm">'+h+'</div></div><div class="legend">Less <i></i><i style="background:#f5b7b1"></i><i style="background:#e0685b"></i><i style="background:#a93226"></i> More</div>';
+    var w=$('heat').querySelector('.hm-wrap');w.scrollLeft=w.scrollWidth;
   }
 
   function renderTrend(a){
@@ -284,7 +316,7 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
   function render(a){
     data=a;var st=streaks(a),subs=subjects(a),done={};
     a.forEach(function(x){var m=/^year:(\d{4})$/.exec(x.test_key||'');if(m)done[m[1]]=1});
-    renderStats(a,st);renderGoal(a);renderHeat(st);renderTrend(a);renderWeak(subs);renderTips(a,subs,done);renderTodo(done);renderList(a);
+    renderStats(a,st);renderStreakCard(st);renderGoal(a);renderHeat(st);renderTrend(a);renderWeak(subs);renderTips(a,subs,done);renderTodo(done);renderList(a);
   }
 
   function showWho(u){
@@ -318,13 +350,18 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
   var q=new URLSearchParams(location.search.slice(1)+'&'+location.hash.slice(1)),err=q.get('error_description')||q.get('error');
   if(err){$('signin').hidden=false;$('auth-msg').className='msg err';$('auth-msg').textContent='Sign-in failed: '+err.replace(/\+/g,' ');try{history.replaceState(null,'',location.pathname)}catch(e){}}
 
+  // keep the streak honest if the tab stays open across midnight
+  function refreshStreak(){var st=streaks(data);renderStats(data,st);renderStreakCard(st);renderHeat(st)}
+  setInterval(refreshStreak,6e4);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)refreshStreak()});
+
   // boot: local data first, then upgrade with account data
   render(U2Z.localAttempts());
   if(!U2Z.configured){showWho(null);return}
   U2Z.getUser().then(function(u){
     showWho(u);if(err&&u)$('signin').hidden=true;
     if(!u)return;
-    return U2Z.sync().then(function(){return U2Z.fetchRemote()}).then(function(r){render(merge(U2Z.localAttempts(),r))});
+    return U2Z.sync().then(function(){return Promise.all([U2Z.fetchRemote(),U2Z.fetchDays().catch(function(){return []})])}).then(function(r){remoteDays=r[1];render(merge(U2Z.localAttempts(),r[0]))});
   }).catch(function(){$('sub').textContent='Could not reach your account right now — showing results saved on this device.'});
 })();
 </script>

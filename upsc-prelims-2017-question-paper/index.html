@@ -647,6 +647,89 @@
     .q-text { font-size: 14px; }
     .btn-nav { padding: 9px 14px; font-size: 13px; }
   }
+
+  /* ====== RESULTS SCREEN v2 — matches the main site (cream + red, Bricolage/IBM Plex) ====== */
+  #results-screen { background: #f8f5ee; color: #18150f; font-family: var(--font-body); min-height: 100vh; }
+  #results-screen .rs-nav { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 20px; background: rgba(248,245,238,.9); backdrop-filter: blur(16px); border-bottom: 1px solid #e0d9cb; border-top: 3px solid transparent; border-image: linear-gradient(90deg,#FF9933 0 33%,#FFF 33% 66%,#138808 66% 100%) 1 0 0 0; }
+  #results-screen .rs-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #18150f; }
+  #results-screen .rs-logo-i { width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg,#c0392b,#a93226); display: flex; align-items: center; justify-content: center; font-size: 15px; box-shadow: 0 3px 10px rgba(192,57,43,.28); }
+  #results-screen .rs-logo-t { font-family: var(--font-heading); font-weight: 700; font-size: 1.15rem; letter-spacing: -.02em; }
+  #results-screen .rs-logo-t b { color: #c0392b; }
+  #results-screen .rs-nav nav { display: flex; gap: 2px; }
+  #results-screen .rs-nav nav a { padding: 7px 12px; font-size: 13px; font-weight: 500; color: #46413a; text-decoration: none; border-radius: 8px; }
+  #results-screen .rs-nav nav a:hover { background: rgba(0,0,0,.05); }
+  #results-screen .rs-wrap { max-width: 980px; margin: 0 auto; padding: 22px 16px 70px; }
+  #results-screen .rs-title h1 { font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: -.02em; }
+  #results-screen .rs-title p { color: #796f62; font-size: 14px; margin: 2px 0 16px; }
+  .rs-card { background: #fff; border: 1px solid #e0d9cb; border-radius: 14px; padding: 18px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+  .rs-card h3 { font-family: var(--font-heading); font-size: 1.02rem; letter-spacing: -.01em; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .rs-card h3 small { font: 400 12px var(--font-body); color: #796f62; }
+  .rs-grid { display: grid; gap: 16px; grid-template-columns: 1.4fr 1fr; margin-bottom: 16px; }
+  .rs-grid > .rs-card { margin-bottom: 0; }
+  @media (max-width: 800px) { .rs-grid { grid-template-columns: 1fr; } }
+  .rs-hero { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+  .rs-ring { position: relative; width: 150px; height: 150px; flex-shrink: 0; }
+  .rs-ring svg { transform: rotate(-90deg); }
+  .rs-ring-c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .rs-ring-c b { font-family: var(--font-heading); font-size: 2rem; line-height: 1; letter-spacing: -.03em; }
+  .rs-ring-c span { font-size: 12px; color: #796f62; margin-top: 2px; }
+  .rs-hero h2 { font-family: var(--font-heading); font-size: 1.35rem; letter-spacing: -.02em; margin-bottom: 4px; }
+  .rs-hero p { color: #46413a; font-size: 14px; }
+  .rs-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .rs-chip { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 99px; background: #f2ede0; color: #46413a; }
+  .rs-chip.up { background: #e6f4ea; color: #1e6b32; } .rs-chip.down { background: #fdecea; color: #c0392b; } .rs-chip.gold { background: #fff7ed; color: #b45309; }
+  .rs-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .rs-tile { background: #fff; border: 1px solid #e0d9cb; border-radius: 12px; padding: 12px 14px; box-shadow: 0 2px 8px rgba(0,0,0,.04); }
+  .rs-tile b { display: block; font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: -.02em; line-height: 1.2; }
+  .rs-tile small { font-size: 12px; color: #796f62; }
+  .rs-tile.g b { color: #1e6b32; } .rs-tile.r b { color: #c0392b; } .rs-tile.n b { color: #796f62; }
+  .rs-marks { display: flex; gap: 8px; flex-wrap: wrap; font-size: 14px; margin-top: 4px; }
+  .rs-marks span { padding: 6px 12px; border-radius: 8px; background: #f2ede0; font-weight: 600; }
+  .rs-marks .p { background: #e6f4ea; color: #1e6b32; } .rs-marks .m { background: #fdecea; color: #c0392b; }
+  .rs-sk { display: flex; align-items: center; gap: 12px; }
+  .rs-flame { font-size: 2.4rem; line-height: 1; } .rs-sk b { font-family: var(--font-heading); font-size: 1.9rem; line-height: 1; letter-spacing: -.03em; }
+  .rs-sk-msg { margin: 10px 0; padding: 9px 12px; border-radius: 8px; font-size: 13px; background: #f2ede0; color: #46413a; }
+  .rs-sk-msg.ok { background: #e6f4ea; color: #1e6b32; font-weight: 600; } .rs-sk-msg.gold { background: #fff7ed; color: #b45309; font-weight: 600; }
+  .rs-wk { display: flex; gap: 6px; } .rs-wk div { flex: 1; text-align: center; font-size: 11px; color: #796f62; font-weight: 600; }
+  .rs-wk i { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 34px; aspect-ratio: 1; margin: 4px auto 0; border-radius: 50%; background: #f2ede0; font-style: normal; font-size: 13px; }
+  .rs-wk .done i { background: #c0392b; color: #fff; } .rs-wk .frozen i { background: #dbeafe; } .rs-wk .today i { border: 2px dashed #c0392b; }
+  .rs-small { font-size: 12px; color: #796f62; margin-top: 8px; } .rs-small a { color: #c0392b; font-weight: 600; }
+  .rs-map { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 6px; }
+  .rs-q { font: 600 12px var(--font-body); height: 36px; border-radius: 8px; border: 1.5px solid transparent; cursor: pointer; }
+  .rs-q.c { background: #e6f4ea; color: #1e6b32; border-color: #b7dfc2; } .rs-q.w { background: #fdecea; color: #c0392b; border-color: #f3b9b2; } .rs-q.s { background: #f2ede0; color: #796f62; border-color: #e0d9cb; }
+  .rs-q.f { box-shadow: 0 0 0 2px #d97706; } .rs-q:hover { filter: brightness(.95); transform: translateY(-1px); }
+  .rs-legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: #796f62; margin-top: 10px; }
+  .rs-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+  .rs-subj { padding: 10px 0; border-top: 1px solid #e0d9cb; } .rs-subj:first-of-type { border-top: 0; }
+  .rs-subj-top { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 14px; }
+  .rs-subj-top span { color: #796f62; font-size: 12px; }
+  .rs-stack { display: flex; height: 9px; border-radius: 5px; overflow: hidden; background: #f2ede0; margin: 6px 0 2px; }
+  .rs-stack i { display: block; height: 100%; } .rs-tag { font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 99px; margin-left: 6px; }
+  .rs-tag.s { background: #e6f4ea; color: #1e6b32; } .rs-tag.w { background: #fdecea; color: #c0392b; }
+  .rs-subj a { color: #c0392b; font-weight: 600; font-size: 12px; text-decoration: none; }
+  .rs-tips { list-style: none; } .rs-tips li { padding: 9px 0; border-top: 1px solid #e0d9cb; font-size: 14px; line-height: 1.5; } .rs-tips li:first-child { border-top: 0; padding-top: 0; }
+  .rs-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+  .rs-tab { font: 600 12px var(--font-body); border: 1px solid #e0d9cb; background: #fff; color: #796f62; padding: 4px 11px; border-radius: 99px; cursor: pointer; }
+  .rs-tab.on { background: #c0392b; border-color: #c0392b; color: #fff; }
+  .rs-tbl-wrap { max-height: 460px; overflow: auto; border: 1px solid #e0d9cb; border-radius: 10px; }
+  .rs-tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .rs-tbl th { position: sticky; top: 0; background: #f2ede0; text-align: left; padding: 8px 10px; font-size: 12px; color: #46413a; }
+  .rs-tbl td { padding: 8px 10px; border-top: 1px solid #e0d9cb; vertical-align: top; } .rs-tbl tr[data-i] { cursor: pointer; } .rs-tbl tr[data-i]:hover td { background: #faf7f0; }
+  .rs-tbl .c { color: #1e6b32; font-weight: 700; } .rs-tbl .w { color: #c0392b; font-weight: 700; } .rs-tbl .s { color: #796f62; font-weight: 700; }
+  .rs-tbl td.q { max-width: 340px; color: #46413a; }
+  .rs-btns { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+  .rs-btn { font: 600 14px var(--font-body); padding: 12px 14px; border-radius: 10px; border: 1.5px solid #cec5b0; background: #fff; color: #18150f; cursor: pointer; text-align: center; text-decoration: none; }
+  .rs-btn.pri { background: #c0392b; border-color: #c0392b; color: #fff; box-shadow: 0 3px 10px rgba(192,57,43,.22); }
+  .rs-btn:disabled { opacity: .45; cursor: not-allowed; }
+
+  /* Review mode: verdict above the explanation */
+  .explanation-box.is-correct { border-left-color: var(--green); }
+  .explanation-box.is-wrong { border-left-color: var(--red); }
+  .explanation-box.is-skipped { border-left-color: var(--gray-text); }
+  .exp-verdict { font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+  .explanation-box.is-correct .exp-verdict { color: var(--green); }
+  .explanation-box.is-wrong .exp-verdict { color: var(--red); }
+  .explanation-box.is-skipped .exp-verdict { color: var(--gray-text); }
 </style>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -719,6 +802,7 @@
           <div class="options-list" id="options-list"></div>
         </div>
         <div class="explanation-box" id="explanation-box">
+          <div class="exp-verdict" id="exp-verdict"></div>
           <h4>✓ Explanation</h4>
           <p id="explanation-text"></p>
         </div>
@@ -806,41 +890,20 @@
 
 <!-- Results Screen -->
 <div id="results-screen">
-  <div class="results-header">
-    <h1 id="results-title">UPSC Prelims 2017 — GS Paper I</h1>
-    <p id="results-sub">Results & Analysis</p>
-  </div>
-  <div class="results-body">
-    <div class="score-hero">
-      <div class="score-circle">
-        <div class="score-val" id="rs-score">0</div>
-        <div class="score-total" id="rs-score-total">/200</div>
-      </div>
-      <h2 id="rs-headline">Your Score</h2>
-      <p id="rs-subtext">Here's your performance breakdown</p>
-      <div class="score-breakdown">
-        <div class="breakdown-card correct"><span class="b-val" id="rs-correct">0</span><div class="b-lbl">Correct</div></div>
-        <div class="breakdown-card wrong"><span class="b-val" id="rs-wrong">0</span><div class="b-lbl">Wrong</div></div>
-        <div class="breakdown-card skip"><span class="b-val" id="rs-skip">0</span><div class="b-lbl">Unattempted</div></div>
-        <div class="breakdown-card score-gained"><span class="b-val" id="rs-accuracy">0%</span><div class="b-lbl">Accuracy</div></div>
-      </div>
-    </div>
-
-    <div class="subject-analysis">
-      <h3>📊 Subject-wise Performance</h3>
-      <div id="subject-rows"></div>
-    </div>
-
-    <button class="results-review-btn" onclick="startReview()">📖 Review All Answers</button>
-    <button class="results-review-btn outline" onclick="retakeTest()">🔄 Retake Test</button>
-    <button class="results-review-btn outline" onclick="location.href='../student-dashboard.html'">📊 My Results</button>
-    <button class="results-review-btn outline" onclick="goHome()">🏠 Back to Home</button>
+  <header class="rs-nav">
+    <a class="rs-logo" href="../index.html" aria-label="UPSC A2Z home"><span class="rs-logo-i" aria-hidden="true">📋</span><span class="rs-logo-t">UPSC <b>A2Z</b></span></a>
+    <nav><a href="../student-dashboard.html">My Results</a><a href="../PYQ/index.html">PYQ Hub</a><a href="../test/">Official Papers</a></nav>
+  </header>
+  <div class="rs-wrap">
+    <div class="rs-title"><h1 id="results-title">UPSC Prelims — GS Paper I</h1><p id="results-sub">Results & Analysis</p></div>
+    <div id="rs-root"></div>
   </div>
 </div>
 
 <script>window.U2Z_BASE="../";</script>
 <script src="../assets/supabase-config.js"></script>
 <script src="../assets/auth.js"></script>
+<script src="../assets/streak.js"></script>
 <script>
 // ============================================================
 // STATE — single source of truth
@@ -891,7 +954,7 @@ const Storage = {
     } catch(e) { return null; }
   },
   clear() {
-    localStorage.removeItem(SAVE_KEY);
+    try { localStorage.removeItem(SAVE_KEY); } catch (e) {} // storage can be blocked (private/in-app browsers) — must not break start/submit
   }
 };
 
@@ -1058,8 +1121,11 @@ function startTest(resume = false) {
 function startTimer() {
   clearInterval(State.timerInterval);
   updateTimerDisplay();
+  // Count down against a wall-clock deadline: setInterval is throttled while the tab is hidden and
+  // stops when the device sleeps, which would silently hand out extra time.
+  const deadline = Date.now() + State.timeRemaining * 1000;
   State.timerInterval = setInterval(() => {
-    State.timeRemaining--;
+    State.timeRemaining = Math.max(0, Math.round((deadline - Date.now()) / 1000));
     updateTimerDisplay();
     if (State.timeRemaining % 30 === 0) Storage.save();
     if (State.timeRemaining <= 0) {
@@ -1133,6 +1199,10 @@ function renderQuestion(idx) {
   const expBox = document.getElementById('explanation-box');
   if (locked && State.reviewMode) {
     document.getElementById('explanation-text').textContent = q.explanation || 'No explanation available.';
+    const rv = getQuestionResult(idx), mine = State.answers[idx];
+    expBox.classList.remove('is-correct', 'is-wrong', 'is-skipped');
+    expBox.classList.add('is-' + rv);
+    document.getElementById('exp-verdict').textContent = (rv === 'correct' ? '✔ Correct — you chose ' + mine : rv === 'wrong' ? '✘ Wrong — you chose ' + mine + ', the correct answer is ' + q.correct : 'Skipped — the correct answer is ' + q.correct) + (q.topic ? ' · ' + q.topic : '');
     expBox.classList.add('show');
   } else {
     expBox.classList.remove('show');
@@ -1399,76 +1469,148 @@ function submitTest(autoSubmit = false) {
     });
   }
 
+  try { if (window.U2Z) { const practice = State.mode === 'practice'; State.lastAttempt = U2Z.addAttempt({ test_key: practice ? State.saveKeyId : 'year:' + State.year, title: practice ? document.getElementById('results-title').textContent : 'UPSC Prelims ' + State.year + ' — ' + State.paper, mode: practice ? 'practice' : null, test_url: location.pathname + location.search, score: score, max_score: State.questions.length * State.markingScheme.correct, correct: correct, wrong: wrong, skipped: skip, accuracy: accuracy, time_taken: Math.max(0, Math.round((State.duration || 7200) - State.timeRemaining)), subject_breakdown: subjectMap }); } } catch (e) {}
   showResults(score, correct, wrong, skip, accuracy, subjectMap);
-  try { if (window.U2Z) { const practice = State.mode === 'practice'; U2Z.addAttempt({ test_key: practice ? State.saveKeyId : 'year:' + State.year, title: practice ? document.getElementById('results-title').textContent : 'UPSC Prelims ' + State.year + ' — ' + State.paper, mode: practice ? 'practice' : null, test_url: location.pathname + location.search, score: score, max_score: State.questions.length * State.markingScheme.correct, correct: correct, wrong: wrong, skipped: skip, accuracy: accuracy, time_taken: Math.max(0, Math.round((State.duration || 7200) - State.timeRemaining)), subject_breakdown: subjectMap }); } } catch (e) {}
 }
 
-function showResults(score, correct, wrong, skip, accuracy, subjectMap) {
+// Results screen v2. Always recomputed from State, so the numbers can never disagree with the review screen.
+// (The arguments are kept only for compatibility with the existing submitTest()/showResults() callers.)
+const RS_SUBJECTS = [[/geograph/i,'Geography','indian-geography'],[/modern/i,'Modern History','modern-history'],[/medieval/i,'Medieval History','medieval-history'],[/ancient/i,'Ancient History','ancient-history'],[/econom/i,'Indian Economy','indian-economy'],[/polity/i,'Indian Polity','indian-polity'],[/environ/i,'Environment & Ecology','environment'],[/s&t|scien|tech/i,'Science & Technology','science-technology'],[/international/i,'International Relations','international-relations'],[/art|culture/i,'Art & Culture','art-and-culture']];
+function rsCanon(n) {
+  n = String(n || 'Other'); const m = n.match(/^Current Affairs \((.+)\)$/); if (m) n = m[1];
+  for (const [re, name, slug] of RS_SUBJECTS) if (re.test(n)) return { name, url: `../PYQ/${slug}-upsc-pyq.html` };
+  return { name: n, url: null };
+}
+function rsEsc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+function rsFmtTime(s) { s = Math.max(0, Math.round(s)); const m = Math.floor(s / 60); return m >= 60 ? `${Math.floor(m / 60)}h ${m % 60}m` : `${m}m ${s % 60}s`; }
+function rsReview(filter, idx) {
+  startReview();
+  if (filter && filter !== 'all') setReviewFilter(filter);
+  if (idx !== undefined) goToQuestion(idx);
+}
+function rsFilter(f, btn) {
+  document.querySelectorAll('#rs-tabs .rs-tab').forEach(b => b.classList.toggle('on', b === btn));
+  document.querySelectorAll('#rs-tbl tbody tr').forEach(tr => { tr.style.display = (f === 'all' || tr.dataset.r === f) ? '' : 'none'; });
+}
+function rsStreakCard(days) {
+  const el = document.getElementById('rs-streak');
+  if (!el) return;
+  if (!window.U2ZStreak) { el.style.display = 'none'; return; }
+  const S = U2ZStreak, today = S.dayNum(new Date()), st = S.compute(days, today);
+  const att = State.lastAttempt, extended = !!(att && att.newDay);
+  let msg;
+  if (st.hitMilestone && extended) msg = `<div class="rs-sk-msg gold">🏅 New badge unlocked: ${st.hitMilestone}-day streak!</div>`;
+  else if (extended) msg = `<div class="rs-sk-msg ok">🔥 Streak extended to ${st.current} day${st.current === 1 ? '' : 's'}! Come back tomorrow to keep it going.</div>`;
+  else if (st.activeToday) msg = `<div class="rs-sk-msg ok">✅ Today is already counted — streak safe at ${st.current} day${st.current === 1 ? '' : 's'}.</div>`;
+  else msg = `<div class="rs-sk-msg">Streak not counted for today.</div>`;
+  const wk = S.week(st, today);
+  const guest = window.U2Z && U2Z.configured && !(U2Z.hasSession && U2Z.hasSession());
+  el.innerHTML = `<h3>Daily streak <small>best ${st.longest} · ${st.totalDays} active days</small></h3>
+    <div class="rs-sk"><span class="rs-flame">🔥</span><div><b>${st.current}</b> <span class="rs-small">day streak</span></div></div>${msg}
+    <div class="rs-wk">${wk.map(d => `<div class="${d.state}">${d.label}<i>${d.state === 'done' ? '✓' : d.state === 'frozen' ? '❄️' : ''}</i></div>`).join('')}</div>
+    <div class="rs-small">${st.next ? `Next badge at <b>${st.next} days</b> · ` : ''}❄️ ${st.freezes}/2 streak freezes (earn one every 7 days in a row)</div>
+    ${guest ? '<div class="rs-small">Streaks are saved on this device. <a href="../student-dashboard.html">Sign in</a> to keep yours on every device.</div>' : ''}`;
+}
+
+function showResults() {
   document.getElementById('test-screen').style.display = 'none';
   document.getElementById('results-screen').style.display = 'block';
   document.getElementById('review-banner').style.display = 'none';
+  window.scrollTo(0, 0);
 
-  if (score === undefined) {
-    // Called from review mode — recalculate
-    let c = 0, w = 0, s = 0;
-    State.questions.forEach((q, idx) => {
-      const ans = State.answers[idx];
-      if (!ans) { s++; return; }
-      if (ans === q.correct) c++;
-      else w++;
-    });
-    score = Math.round((c * State.markingScheme.correct + w * State.markingScheme.wrong) * 10) / 10;
-    correct = c; wrong = w; skip = s;
-    accuracy = c + w > 0 ? Math.round((c / (c + w)) * 100) : 0;
-    const sm = {};
-    if (!State.mode) {
-      State.questions.forEach((q, idx) => {
-        const sub = q.subject;
-        if (!sm[sub]) sm[sub] = { total: 0, correct: 0, attempted: 0 };
-        sm[sub].total++;
-        const ans = State.answers[idx];
-        if (ans) { sm[sub].attempted++; if (ans === q.correct) sm[sub].correct++; }
-      });
-    }
-    subjectMap = sm;
-  }
+  const qs = State.questions, ms = State.markingScheme, practice = State.mode === 'practice';
+  const rs = qs.map((q, i) => { const a = State.answers[i]; return !a ? 's' : a === q.correct ? 'c' : 'w'; });
+  const correct = rs.filter(x => x === 'c').length, wrong = rs.filter(x => x === 'w').length, skip = rs.length - correct - wrong;
+  const attempted = correct + wrong, penalty = Math.abs(ms.wrong), gained = correct * ms.correct, lost = wrong * penalty;
+  const r1 = n => Math.round(n * 10) / 10, score = r1(gained - lost), max = qs.length * ms.correct;
+  const accuracy = attempted ? Math.round(correct / attempted * 100) : 0, pct = max ? Math.round(score / max * 100) : 0;
+  const used = Math.max(0, (State.duration || 7200) - State.timeRemaining), budget = State.duration || 7200;
+  const tier = pct >= 65 ? ['🎉 Excellent performance!', '#1e6b32'] : pct >= 50 ? ['👍 Good attempt!', '#b45309'] : pct >= 33 ? ['📈 Getting there', '#b45309'] : ['💪 Keep practicing!', '#c0392b'];
+  const C = 2 * Math.PI * 62, fill = Math.max(0, Math.min(1, score / max));
 
-  // Scale the headline/max-score to the actual quiz size instead of the
-  // hardcoded 200-mark, 100-question official-paper assumptions — a short
-  // topic quiz would otherwise show a misleading "/200" and thresholds.
-  const maxScore = State.totalMarks || 200;
-  const excellentCut = maxScore * 0.65;
-  const goodCut = maxScore * 0.5;
+  // vs previous attempts of the same test (this device)
+  let chips = '';
+  try {
+    const key = practice ? State.saveKeyId : 'year:' + State.year, cur = State.lastAttempt && State.lastAttempt.id;
+    const prev = (window.U2Z ? U2Z.localAttempts() : []).filter(a => a.test_key === key && a.id !== cur);
+    if (prev.length) {
+      const d = r1(score - prev[0].score), best = Math.max(...prev.map(a => +a.score));
+      chips += `<span class="rs-chip ${d >= 0 ? 'up' : 'down'}">${d >= 0 ? '▲ +' : '▼ '}${d} vs last attempt</span>`;
+      if (score > best) chips += '<span class="rs-chip gold">🏆 New personal best</span>';
+    } else chips += '<span class="rs-chip">First attempt on this device</span>';
+  } catch (e) {}
+  chips += `<span class="rs-chip">${attempted}/${qs.length} attempted</span>`;
 
-  document.getElementById('rs-score').textContent = score;
-  document.getElementById('rs-score-total').textContent = `/${maxScore}`;
-  document.getElementById('rs-correct').textContent = correct;
-  document.getElementById('rs-wrong').textContent = wrong;
-  document.getElementById('rs-skip').textContent = skip;
-  document.getElementById('rs-accuracy').textContent = accuracy + '%';
-  document.getElementById('rs-headline').textContent = score >= excellentCut ? '🎉 Excellent Performance!' : score >= goodCut ? '👍 Good Attempt!' : '💪 Keep Practicing!';
-  document.getElementById('rs-subtext').textContent = `You scored ${score}/${maxScore} with ${accuracy}% accuracy on attempted questions.`;
+  // subjects (canonical names, so "Economics" and "Indian Economy" are one row)
+  const sub = {};
+  qs.forEach((q, i) => { const c = rsCanon(q.subject), s = sub[c.name] = sub[c.name] || { name: c.name, url: c.url, t: 0, c: 0, w: 0, s: 0 }; s.t++; s[rs[i]]++; });
+  const subs = Object.values(sub).sort((a, b) => b.t - a.t);
+  const subHTML = practice ? '' : `<div class="rs-card"><h3>Subject-wise performance <small>strongest tags need ≥3 attempts</small></h3>${subs.map(s => {
+    const net = r1(s.c * ms.correct - s.w * penalty), acc = s.c + s.w ? Math.round(s.c / (s.c + s.w) * 100) : 0, p = n => (n / s.t * 100).toFixed(1) + '%';
+    const tag = s.c + s.w >= 3 && acc >= 70 ? '<span class="rs-tag s">Strong</span>' : (s.t >= 3 && s.c / s.t < 0.4) ? '<span class="rs-tag w">Needs work</span>' : '';
+    return `<div class="rs-subj"><div class="rs-subj-top"><div><b>${rsEsc(s.name)}</b>${tag}</div><span>${s.c}✔ ${s.w}✘ ${s.s}– of ${s.t} · ${net >= 0 ? '+' : ''}${net} marks · ${acc}% accuracy</span></div>
+      <div class="rs-stack"><i style="width:${p(s.c)};background:#1e6b32"></i><i style="width:${p(s.w)};background:#c0392b"></i><i style="width:${p(s.s)};background:#cec5b0"></i></div>
+      ${s.url && s.c / s.t < 0.5 ? `<a href="${s.url}">Practice ${rsEsc(s.name)} PYQs →</a>` : ''}</div>`;
+  }).join('')}</div>`;
 
-  // Subject-wise breakdown is redundant for a single-topic practice quiz.
-  const subjectAnalysisEl = document.querySelector('.subject-analysis');
-  if (subjectAnalysisEl) subjectAnalysisEl.style.display = State.mode ? 'none' : '';
+  // topics to revise = topics with the most missed (wrong + skipped) questions
+  const miss = {};
+  qs.forEach((q, i) => { if (rs[i] !== 'c' && q.topic) miss[q.topic] = (miss[q.topic] || 0) + 1; });
+  const topics = Object.entries(miss).sort((a, b) => b[1] - a[1]).slice(0, 6);
 
-  // Subject rows
-  const subjectEl = document.getElementById('subject-rows');
-  subjectEl.innerHTML = '';
-  Object.entries(subjectMap)
-    .sort((a, b) => b[1].total - a[1].total)
-    .forEach(([subj, data]) => {
-      const pct = data.total > 0 ? Math.round((data.correct / data.total) * 100) : 0;
-      const row = document.createElement('div');
-      row.className = 'subj-row';
-      row.innerHTML = `
-        <div class="subj-name">${subj}</div>
-        <div class="subj-bar-track"><div class="subj-bar-fill" style="width:${pct}%"></div></div>
-        <div class="subj-score">${data.correct}/${data.total} (${pct}%)</div>
-      `;
-      subjectEl.appendChild(row);
-    });
+  // insights — all derived from the numbers above, nothing generic
+  const tips = [];
+  if (wrong) { const be = Math.round(penalty / (ms.correct + penalty) * 100); tips.push(`Wrong answers cost you <b>${r1(lost)} marks</b>. Guessing only pays when your hit-rate is above <b>${be}%</b> — yours was <b>${accuracy}%</b>${accuracy >= be ? ', so your attempts were worth it' : ', so cut blind guesses'}.`); }
+  if (skip && ms.correct / penalty > 2) tips.push(`You left <b>${skip}</b> unattempted. If you can eliminate even one option, guessing has a positive expected value (+${r1(ms.correct / 3 - penalty * 2 / 3)} marks per question).`);
+  const weakest = practice ? null : subs.filter(s => s.t >= 3).sort((a, b) => a.c / a.t - b.c / b.t)[0];
+  if (weakest && weakest.c / weakest.t < 0.6) tips.push(`Weakest subject: <b>${rsEsc(weakest.name)}</b> (${weakest.c}/${weakest.t} correct).${weakest.url ? ` <a href="${weakest.url}" style="color:#c0392b;font-weight:600">Practice it →</a>` : ''}`);
+  if (attempted) tips.push(`You used <b>${rsFmtTime(used)}</b> of ${rsFmtTime(budget)} — about <b>${Math.round(used / attempted)}s</b> per attempted question${used > budget * 0.95 ? ' (you used almost all the time)' : ''}.`);
+  if (wrong) tips.push(`Review your <b>${wrong}</b> wrong answers first — they cost you the most.`);
+
+  const rows = qs.map((q, i) => {
+    const mine = State.answers[i], r = rs[i], m = r === 'c' ? '+' + ms.correct : r === 'w' ? '−' + r1(penalty) : '0';
+    return `<tr data-i="${i}" data-r="${r}"><td>${i + 1}</td><td class="q">${rsEsc(rsCanon(q.subject).name)}${q.topic ? ' · ' + rsEsc(q.topic) : ''}</td><td>${mine || '–'}</td><td>${q.correct}</td><td class="${r}">${r === 'c' ? '✔ Correct' : r === 'w' ? '✘ Wrong' : 'Skipped'}</td><td>${m}</td></tr>`;
+  }).join('');
+
+  document.getElementById('rs-root').innerHTML = `
+    <div class="rs-grid">
+      <div class="rs-card"><div class="rs-hero">
+        <div class="rs-ring"><svg width="150" height="150" viewBox="0 0 150 150"><circle cx="75" cy="75" r="62" fill="none" stroke="#f2ede0" stroke-width="12"/><circle cx="75" cy="75" r="62" fill="none" stroke="${tier[1]}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C * fill} ${C}"/></svg>
+          <div class="rs-ring-c"><b>${score}</b><span>out of ${max}</span></div></div>
+        <div style="flex:1;min-width:200px"><h2>${tier[0]}</h2><p>You scored <b>${score}/${max}</b> (${pct}%) with <b>${accuracy}%</b> accuracy on the questions you attempted.</p>
+          <div class="rs-chips">${chips}</div>
+          <div class="rs-marks" style="margin-top:12px"><span class="p">+${r1(gained)} correct</span><span class="m">−${r1(lost)} negative</span><span>= ${score} net</span></div></div>
+      </div></div>
+      <div class="rs-card" id="rs-streak"></div>
+    </div>
+    <div class="rs-tiles">
+      <div class="rs-tile g"><b>${correct}</b><small>Correct</small></div><div class="rs-tile r"><b>${wrong}</b><small>Wrong</small></div><div class="rs-tile n"><b>${skip}</b><small>Unattempted</small></div>
+      <div class="rs-tile"><b>${accuracy}%</b><small>Accuracy</small></div><div class="rs-tile"><b>${Math.round(attempted / qs.length * 100)}%</b><small>Attempt rate</small></div><div class="rs-tile"><b>${rsFmtTime(used)}</b><small>Time used</small></div>
+    </div>
+    <div class="rs-card"><h3>Question map <small>tap a number to see the answer &amp; explanation</small></h3>
+      <div class="rs-map">${rs.map((r, i) => `<button class="rs-q ${r}${State.flagged.has(i) ? ' f' : ''}" onclick="rsReview('all',${i})" title="Q${i + 1}: ${r === 'c' ? 'correct' : r === 'w' ? 'wrong' : 'skipped'}">${i + 1}</button>`).join('')}</div>
+      <div class="rs-legend"><span><i style="background:#b7dfc2"></i>Correct</span><span><i style="background:#f3b9b2"></i>Wrong</span><span><i style="background:#e0d9cb"></i>Skipped</span><span><i style="box-shadow:0 0 0 2px #d97706;background:#fff"></i>Marked for review</span></div></div>
+    ${subHTML}
+    <div class="rs-grid">
+      <div class="rs-card"><h3>What to do next</h3>${tips.length ? `<ul class="rs-tips">${tips.map(t => `<li>${t}</li>`).join('')}</ul>` : '<p class="rs-small">Attempt some questions to get personalised tips.</p>'}</div>
+      <div class="rs-card"><h3>Topics to revise <small>most missed</small></h3>${topics.length ? `<ul class="rs-tips">${topics.map(([t, n]) => `<li>${rsEsc(t)} <span class="rs-small">· ${n} missed</span></li>`).join('')}</ul>` : '<p class="rs-small">Nothing to revise 🎉 — or no topic tags on the missed questions.</p>'}</div>
+    </div>
+    <div class="rs-card"><h3>Question-by-question <span class="rs-tabs" id="rs-tabs"><button class="rs-tab on" onclick="rsFilter('all',this)">All ${qs.length}</button><button class="rs-tab" onclick="rsFilter('w',this)">Wrong ${wrong}</button><button class="rs-tab" onclick="rsFilter('s',this)">Skipped ${skip}</button><button class="rs-tab" onclick="rsFilter('c',this)">Correct ${correct}</button></span></h3>
+      <div class="rs-tbl-wrap"><table class="rs-tbl" id="rs-tbl"><thead><tr><th>Q</th><th>Subject · topic</th><th>You</th><th>Answer</th><th>Result</th><th>Marks</th></tr></thead><tbody>${rows}</tbody></table></div></div>
+    <div class="rs-btns">
+      <button class="rs-btn pri" onclick="rsReview('all')">📖 Review all answers</button>
+      <button class="rs-btn" onclick="rsReview('wrong')" ${wrong ? '' : 'disabled'}>✘ Review mistakes (${wrong})</button>
+      <button class="rs-btn" onclick="rsReview('skipped')" ${skip ? '' : 'disabled'}>Review skipped (${skip})</button>
+      <button class="rs-btn" onclick="retakeTest()">🔄 Retake test</button>
+      <a class="rs-btn" href="../student-dashboard.html">📊 My dashboard</a>
+      <a class="rs-btn" href="../index.html">🏠 Home</a>
+    </div>`;
+  document.getElementById('rs-tbl').onclick = e => { const tr = e.target.closest('tr[data-i]'); if (tr) rsReview('all', +tr.dataset.i); };
+
+  // streak: local days now, then upgrade with the account's full history when signed in
+  const local = () => (window.U2Z && U2Z.localDays ? U2Z.localDays() : []);
+  rsStreakCard(local());
+  try { if (window.U2Z && U2Z.hasSession && U2Z.hasSession()) U2Z.fetchDays().then(d => rsStreakCard(local().concat(d))).catch(() => {}); } catch (e) {}
 }
 
 // ============================================================

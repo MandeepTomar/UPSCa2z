@@ -3,11 +3,20 @@
 (function () {
   var CFG = window.U2Z_CONFIG || {};
   var configured = !!CFG.url && CFG.url.indexOf('YOUR-PROJECT') === -1 && !!CFG.anonKey && CFG.anonKey.indexOf('YOUR-') === -1;
-  var LS = 'upsca2z_attempts_v1';
+  var LS = 'upsca2z_attempts_v1', LSD = 'upsca2z_days_v1';
   var client = null, loading = null;
 
   function readLocal() { try { return JSON.parse(localStorage.getItem(LS)) || []; } catch (e) { return []; } }
   function writeLocal(a) { try { localStorage.setItem(LS, JSON.stringify(a.slice(0, 200))); } catch (e) {} }
+  // Active-day numbers (local calendar days). Kept separately from attempts: attempts are capped at
+  // 200, but a streak must never shrink just because old attempts were trimmed.
+  function dayNum(d) { var x = new Date(d); return Math.floor(Date.UTC(x.getFullYear(), x.getMonth(), x.getDate()) / 864e5); }
+  function readDays() { try { var d = JSON.parse(localStorage.getItem(LSD)); return Array.isArray(d) ? d : []; } catch (e) { return []; } }
+  function writeDays(d) { try { localStorage.setItem(LSD, JSON.stringify(d)); } catch (e) {} }
+  function allLocalDays() {
+    var set = {}; readDays().concat(readLocal().map(function (a) { return dayNum(a.created_at); })).forEach(function (d) { if (isFinite(d)) set[d] = 1; });
+    return Object.keys(set).map(Number);
+  }
   function uuid() {
     return (crypto.randomUUID ? crypto.randomUUID() :
       'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
@@ -42,11 +51,15 @@
     configured: configured,
     hasSession: hasSession,
     localAttempts: readLocal,
+    localDays: allLocalDays,
 
     addAttempt: function (a) {
       a.id = uuid();
       a.created_at = new Date().toISOString();
+      var dn = dayNum(a.created_at), had = allLocalDays().indexOf(dn) !== -1;
       var all = readLocal(); all.unshift(a); writeLocal(all);
+      var days = readDays(); if (days.indexOf(dn) === -1) { days.push(dn); writeDays(days); }
+      a.newDay = !had; // first test of the day on this device (set after saving, so it isn't persisted)
       if (hasSession()) U2Z.sync().catch(function () {});
       return a;
     },
@@ -76,8 +89,10 @@
           });
           return c.from('test_attempts').upsert(rows, { onConflict: 'id' }).then(function (res) {
             if (res.error) throw res.error;
-            pending.forEach(function (a) { a.synced = true; });
-            writeLocal(all);
+            // re-read: a test saved while the upload was in flight must not be overwritten by our stale copy
+            var sent = {}; pending.forEach(function (a) { sent[a.id] = 1; });
+            var fresh = readLocal(); fresh.forEach(function (a) { if (sent[a.id]) a.synced = true; });
+            writeLocal(fresh);
           });
         });
       });
@@ -88,6 +103,15 @@
         if (!c) return [];
         return c.from('test_attempts').select('*').order('created_at', { ascending: false }).limit(200)
           .then(function (r) { if (r.error) throw r.error; return r.data || []; });
+      });
+    },
+
+    // Every day the account has an attempt (light query: timestamps only).
+    fetchDays: function () {
+      return getClient().then(function (c) {
+        if (!c) return [];
+        return c.from('test_attempts').select('created_at').order('created_at', { ascending: false }).limit(5000)
+          .then(function (r) { if (r.error) throw r.error; return (r.data || []).map(function (x) { return dayNum(x.created_at); }); });
       });
     },
 
@@ -105,6 +129,7 @@
       return getClient().then(function (c) { return c && c.auth.signOut(); }).then(function (r) {
         // Drop attempts already mirrored to the account; keep unsynced ones so nothing is lost.
         writeLocal(readLocal().filter(function (a) { return !a.synced; }));
+        writeDays([]); // days of the account must not leak into the next guest on a shared device
         return r;
       });
     }

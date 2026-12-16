@@ -542,7 +542,7 @@
         "progressive taxation combined with progressive expenditure",
         "progressive taxation combined with regressive expenditure",
         "regressive taxation combined with progressive expenditure",
-        "regressive taxation combined with progressive expenditure"
+        "regressive taxation combined with regressive expenditure"
       ],
       "correct": "A",
       "explanation": "Redistribution of income is best achieved through a combination of progressive taxation (where higher incomes are taxed at higher rates) and progressive expenditure (where government spending is targeted to benefit lower-income groups more), reinforcing equity from both the revenue and spending sides.",
