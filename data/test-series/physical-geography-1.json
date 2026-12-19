@@ -1,0 +1,1517 @@
+{
+ "id": "physical-geography-1",
+ "title": "Physical Geography — Test 1",
+ "subject": "Geography",
+ "topic": "Physical Geography",
+ "paper": "Test Series",
+ "totalQuestions": 100,
+ "totalMarks": 200,
+ "duration": 7200,
+ "markingScheme": {
+  "correct": 2,
+  "wrong": -0.666,
+  "unattempted": 0
+ },
+ "questions": [
+  {
+   "question": "Chemical weathering of rocks is much greater in a place with:",
+   "options": [
+    "Cold and dry climate",
+    "Hot and humid climate",
+    "Hot and dry climate",
+    "Cold and humid climate"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "Chemical weathering (solution, carbonation, hydration, oxidation) needs water and warmth. It is fastest in hot, humid climates. Cold or dry climates favour physical (mechanical) weathering.",
+   "source": "NDA & NA Exam (I) 2018",
+   "id": "PG1-001"
+  },
+  {
+   "question": "Which among the following is a west flowing river?",
+   "options": [
+    "Teesta",
+    "Tapti",
+    "Subarnarekha",
+    "Betwa"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "The Tapti flows west through a rift valley into the Arabian Sea. Teesta and Subarnarekha flow east to the Bay of Bengal, and the Betwa joins the Yamuna.",
+   "source": "CISF AC (EXE) LDCE 2020",
+   "id": "PG1-002"
+  },
+  {
+   "question": "With reference to the water on the planet Earth, consider the following statements:\n1. The amount of water in the rivers and lakes is more than the amount of groundwater.\n2. The amount of water in polar ice caps and glaciers is more than the amount of groundwater.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Oceanography",
+   "explanation": "Most fresh water is locked in ice caps and glaciers (about 69% of fresh water), far more than groundwater. Groundwater is much larger than the water in rivers and lakes. So Statement 1 is wrong and Statement 2 is correct.",
+   "source": "UPSC CSE 2021",
+   "id": "PG1-003"
+  },
+  {
+   "question": "Which one of the following is the correct sequence of the hills of Central India located from West to East?",
+   "options": [
+    "Maikal, Satpura, Mahadeo and Chhotanagpur",
+    "Satpura, Mahadeo, Maikal and Chhotanagpur",
+    "Maikal, Mahadeo, Satpura and Chhotanagpur",
+    "Satpura, Mahadeo, Chhotanagpur and Maikal"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "From west to east, the central Indian hills run in the order Satpura, Mahadeo, Maikal and Chhotanagpur.",
+   "source": "",
+   "id": "PG1-004"
+  },
+  {
+   "question": "The ‘eye of the cyclone’ has:",
+   "options": [
+    "Abnormally high temperature and lowest pressure",
+    "Abnormally low temperature and pressure",
+    "Clear sky and lowest temperature",
+    "Dense cloud cover and low pressure"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "The eye is the calm centre of a tropical cyclone. Air sinks and warms there, so it is the warmest part of the storm and has the lowest pressure.",
+   "source": "CDS Exam (I) 2016",
+   "id": "PG1-005"
+  },
+  {
+   "question": "Consider the following statements:\nStatement I: In the context of effect of water on rocks, chalk is known as a very permeable rock whereas clay is known as quite an impermeable or least permeable rock.\nStatement II: Chalk is porous and hence can absorb water.\nStatement III: Clay is not at all porous.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement II and Statement III are correct and both of them explain Statement I",
+    "Both Statement II and Statement III are correct but only one of them explains Statement I",
+    "Only one of the Statements II and III is correct and that explains Statement I",
+    "Neither Statement II nor Statement III is correct"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Rocks & Minerals",
+   "explanation": "Chalk is porous and absorbs water, and it is also permeable, so it lets water pass through; Statement II is correct. Clay is actually quite porous, but its pores are so tiny that water cannot pass through, so it is impermeable. Statement III says it is 'not at all porous', which is wrong. Only Statement II is correct, and it explains Statement I.",
+   "source": "UPSC CSE 2025",
+   "id": "PG1-006"
+  },
+  {
+   "question": "Which of the following causes adiabatic temperature changes in atmosphere?",
+   "options": [
+    "Deflection and advection",
+    "Latent heat of condensation",
+    "Expansion and compression of the air",
+    "Partial absorption of solar radiation by the atmosphere"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "Adiabatic temperature changes happen without any exchange of heat with the surroundings. Rising air expands and cools, and sinking air is compressed and warms. This is why expansion and compression are the cause.",
+   "source": "CDS Exam (I) 2018",
+   "id": "PG1-007"
+  },
+  {
+   "question": "Which one of the following is not a fluvial landform?",
+   "options": [
+    "Cirque",
+    "Gorge",
+    "Braids",
+    "Canyon"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "A cirque is an armchair-shaped hollow carved by a glacier, so it is a glacial landform. Gorges, canyons and braided channels are all created by running water (fluvial).",
+   "source": "CDS Exam (II) 2020",
+   "id": "PG1-008"
+  },
+  {
+   "question": "Consider the following statements:\n1. In India, the Himalayas are spread over five States only.\n2. Western Ghats are spread over five States only.\n3. Pulicat Lake is spread over two States only.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "The Himalayas spread across many more than five States and Union Territories, so Statement 1 is wrong. The Western Ghats cover six States (Gujarat, Maharashtra, Goa, Karnataka, Kerala and Tamil Nadu), so Statement 2 is wrong. Pulicat Lake lies in Andhra Pradesh and Tamil Nadu, so Statement 3 is correct.",
+   "source": "UPSC CSE 2017",
+   "id": "PG1-009"
+  },
+  {
+   "question": "With reference to the Earth's atmosphere, which one of the following statements is correct?",
+   "options": [
+    "The total amount of insolation received at the equator is roughly about 10 times of that received at the poles.",
+    "Infrared rays constitute roughly two- thirds of insolation.",
+    "Infrared waves are largely absorbed by water vapour that is concentrated in the lower atmosphere.",
+    "Infrared waves are a part of visible spectrum of electromagnetic waves of solar radiation."
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "Water vapour is concentrated in the lower atmosphere and absorbs infrared (long-wave) radiation, which is why option C is correct. The other options are wrong: the equator receives about 2.5 times, not 10 times, the insolation of the poles; infrared makes up roughly half of insolation, not two-thirds; and infrared lies outside the visible spectrum.",
+   "source": "UPSC CSE 2023",
+   "id": "PG1-010"
+  },
+  {
+   "question": "Which one of the following is a cold local wind?",
+   "options": [
+    "Santa Ana",
+    "Chinook",
+    "Mistral",
+    "Loo"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Pressure & Winds",
+   "explanation": "The Mistral is a cold, dry wind that blows from the Alps down the Rhône valley in southern France. Chinook, Santa Ana and Loo are warm or hot, dry winds.",
+   "source": "NDA & NA Exam (I-II) 2020",
+   "id": "PG1-011"
+  },
+  {
+   "question": "Which of the following statements is not correct?",
+   "options": [
+    "Black soil is locally called ‘regur’.",
+    "According to Krabs, the regur soil is essentially a mature soil.",
+    "Black soils are highly retentive to moisture.",
+    "Black soil is found in Himalayan region."
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Soils",
+   "explanation": "Black soil (regur) is typical of the Deccan lava region, not the Himalaya. It is moisture-retentive and clayey.",
+   "source": "",
+   "id": "PG1-012"
+  },
+  {
+   "question": "Gandikota canyon of South India was created by which one of the following rivers?",
+   "options": [
+    "Cauvery",
+    "Manjira",
+    "Pennar",
+    "Tungabhadra"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "Gandikota canyon in Andhra Pradesh, called the 'Grand Canyon of India', was cut by the Pennar river through the Erramala hills.",
+   "source": "UPSC CSE 2022",
+   "id": "PG1-013"
+  },
+  {
+   "question": "The lowest temperature is observed/recorded in which one of the following layers of the atmosphere?",
+   "options": [
+    "Stratosphere",
+    "Mesosphere",
+    "Thermosphere",
+    "Troposphere"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "In the mesosphere temperature falls with height to about −90°C, the lowest in the atmosphere. In the thermosphere, temperature rises sharply with height.",
+   "source": "CAPF (ACs) Exam 2018",
+   "id": "PG1-014"
+  },
+  {
+   "question": "Which of the following are the evidences of the phenomenon of continental drift?\nI. The belt of ancient rocks from Brazil coast matches with those from Western Africa.\nII. The gold deposits of Ghana are derived from the Brazil plateau when the two continents lay side by side.\nIII. The Gondwana system of sediments from India is known to have its counterparts in six different landmasses of the Southern Hemisphere.\nSelect the correct answer using the code given below:",
+   "options": [
+    "I and III only",
+    "I and II only",
+    "I, II and III",
+    "II and III only"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Interior & Plate Tectonics",
+   "explanation": "All three are classic evidence for continental drift. The ancient rock belts of the Brazilian coast match those of West Africa, the gold deposits of Ghana are linked to the Brazilian plateau when the continents lay side by side, and the Gondwana sediments of India have counterparts in the other southern landmasses.",
+   "source": "UPSC CSE 2025",
+   "id": "PG1-015"
+  },
+  {
+   "question": "Consider the following pairs:\nFamous place — River\n1. Pandharpur: Chandrabhaga\n2. Tiruchirappalli: Cauvery\n3. Hampi: Malaprabha\nWhich of the pairs given above are correctly matched?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "Pandharpur lies on the Bhima (called Chandrabhaga there), and Tiruchirappalli is on the Cauvery, so pairs 1 and 2 are correct. Hampi is on the Tungabhadra, not the Malaprabha, so pair 3 is wrong.",
+   "source": "UPSC CSE 2019",
+   "id": "PG1-016"
+  },
+  {
+   "question": "Match List-I with List-II and select the correct answer using the code given below the lists:\nList-I (Tropical cyclone)\nA. Baguios\nB. Hurricanes\nC. Typhoons\nD. Willy-Willies\nList-II (Country)\n1. Australia\n2. China\n3. Philippines\n4. United States of America",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-1, C-3, D-4"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "Tropical cyclones have different names in different regions: Baguios in the Philippines, hurricanes in the USA and the Caribbean, typhoons in China and Japan (the China Sea), and willy-willies in Australia. The correct match is A-3, B-4, C-2, D-1.",
+   "source": "",
+   "id": "PG1-017"
+  },
+  {
+   "question": "The black cotton soil of India has been formed due to the weathering of",
+   "options": [
+    "brown forest soil",
+    "fissure volcanic rock",
+    "granite and schist",
+    "shale and limestone"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Soils",
+   "explanation": "Black cotton soil (regur) is formed from the weathering of the basaltic lava of the Deccan Trap, which came from fissure volcanic eruptions.",
+   "source": "UPSC CSE 2021",
+   "id": "PG1-018"
+  },
+  {
+   "question": "Consider the following statements:\nStatement I: The amount of dust particles in the atmosphere is more in subtropical and temperate areas than in equatorial and polar regions.\nStatement II: Subtropical and temperate areas have less dry winds.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "Statement I is correct but Statement II is not correct",
+    "Statement I is not correct but Statement II is correct"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "Dust is more abundant in subtropical and temperate zones, where there are dry winds and large deserts, than in the equatorial and polar regions; Statement I is correct. Statement II says these zones have 'less dry winds', which is wrong because they have more dry winds. Only Statement I is correct.",
+   "source": "UPSC CSE 2025",
+   "id": "PG1-019"
+  },
+  {
+   "question": "Consider the following description:\n1. Annual and daily range of temperatures is low.\n2. Precipitation occurs throughout the year.\n3. Precipitation varies between 50 cm – 250 cm.\nWhat is this type of climate?",
+   "options": [
+    "Equatorial climate",
+    "China type climate",
+    "Humid subtropical climate",
+    "Marine West coast climate"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Climate",
+   "explanation": "Low annual and daily temperature ranges together with rain throughout the year (50–250 cm) describe the Marine West Coast (British type) climate, where the nearby ocean moderates temperatures. Equatorial climates have much heavier rainfall (above 250 cm) and are hotter all year, while the other types have a marked dry season or large temperature ranges.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-020"
+  },
+  {
+   "question": "Which one of the following groups of cities does not have Sclerophyll as its natural vegetation cover?",
+   "options": [
+    "Valparaiso and Cape Town",
+    "Lisbon and Perth",
+    "Los Angeles and Adelaide",
+    "Las Vegas and Queensland"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Natural Vegetation",
+   "explanation": "Sclerophyll (hard-leaved) vegetation is characteristic of Mediterranean climates, as at Valparaiso, Cape Town, Lisbon, Perth, Los Angeles and Adelaide. Las Vegas is a desert and Queensland is tropical/subtropical.",
+   "source": "CDS Exam (I) 2020",
+   "id": "PG1-021"
+  },
+  {
+   "question": "With reference to ‘Indian Ocean Dipole (IOD)’, sometimes mentioned in the news while forecasting Indian monsoon, which of the following statements is/are correct?\n1. IOD phenomenon is characterised by a difference in sea surface temperature between tropical Western Indian Ocean and tropical Eastern Pacific Ocean.\n2. An IOD phenomenon can influence an El Niño’s impact on the monsoon.\nSelect the correct answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Climate",
+   "explanation": "The Indian Ocean Dipole is a difference in sea-surface temperature between the western and eastern tropical Indian Ocean, not the Pacific, so Statement 1 is wrong. A positive IOD can offset the effect of El Niño on the Indian monsoon, so Statement 2 is correct.",
+   "source": "UPSC CSE 2017",
+   "id": "PG1-022"
+  },
+  {
+   "question": "Consider the following statements:\n1. In a seismograph, P waves are recorded earlier than S waves.\n2. In P waves, the individual particles vibrate to and fro in the direction of wave propagation whereas in S waves, the particles vibrate up and down at right angles to the direction of wave propagation.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Interior & Plate Tectonics",
+   "explanation": "P (primary) waves are the fastest, so a seismograph records them first. They are longitudinal: particles vibrate to and fro along the direction of travel. S (secondary) waves are slower and transverse: particles vibrate at right angles to the direction of travel. S waves cannot pass through liquids. Both statements are correct.",
+   "source": "UPSC CSE 2023",
+   "id": "PG1-023"
+  },
+  {
+   "question": "In the region of eastern shore of Adriatic Sea, a cold and dry wind blowing down from the mountain is known as",
+   "options": [
+    "Mistral",
+    "Bora",
+    "Bise",
+    "Blizzard"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Pressure & Winds",
+   "explanation": "The Bora is a cold, dry katabatic wind that blows down from the mountains onto the eastern shore of the Adriatic Sea (Croatia and Italy). The Mistral is a cold wind in southern France.",
+   "source": "CDS Exam (I) 2020",
+   "id": "PG1-024"
+  },
+  {
+   "question": "Which of the following has/have shrunk immensely/dried up in the recent past due to human activities?\n1. Aral Sea\n2. Black Sea\n3. Lake Baikal\nSelect the correct answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 and 3",
+    "2 only",
+    "1 and 3"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "World Physical Features",
+   "explanation": "The Aral Sea has shrunk drastically because the Amu Darya and Syr Darya were diverted for irrigation. The Black Sea and Lake Baikal have not dried up.",
+   "source": "UPSC CSE 2018",
+   "id": "PG1-025"
+  },
+  {
+   "question": "Which one of the following does not illustrate the importance of the Coral Reef?",
+   "options": [
+    "They provide employment to the people",
+    "They supply building materials",
+    "They protect shoreline from storms",
+    "They protect communities from earthquakes"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Oceanography",
+   "explanation": "Coral reefs support fishing and tourism jobs, supply building material, and protect coasts from storms and waves. They do not protect communities from earthquakes.",
+   "source": "CAPF (ACs) Exam 2020",
+   "id": "PG1-026"
+  },
+  {
+   "question": "Consider the following statements:\n1. Amarkantak Hills are at the confluence of Vindhya and Sahyadri Ranges.\n2. Biligirirangan Hills constitute the easternmost part of Satpura Range.\n3. Seshachalam Hills Constitute the southernmost part of Western Ghats.\nHow many of the statements given above the correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "Amarkantak lies where the Vindhya and Satpura ranges meet, not the Sahyadri. The Biligirirangan Hills lie where the Eastern and Western Ghats meet, not in the Satpura range. The Seshachalam Hills are part of the Eastern Ghats, not the southernmost Western Ghats. None of the statements is correct.",
+   "source": "UPSC CSE 2023",
+   "id": "PG1-027"
+  },
+  {
+   "question": "On June 21 every year, which of the following latitude(s) experience(s) a sunlight of more than 12 hours?\n1. Equator\n2. Tropic of Cancer\n3. Tropic of Capricorn\n4. Arctic Circle\nSelect the correct answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 and 4",
+    "2 and 4"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Astronomy & Earth Motions",
+   "explanation": "On 21 June the Northern Hemisphere is tilted towards the Sun, so every place north of the Equator has more than 12 hours of daylight. This includes the Tropic of Cancer and the Arctic Circle (about 24 hours). The Equator always has about 12 hours, and the Tropic of Capricorn gets less than 12 hours.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-028"
+  },
+  {
+   "question": "Which one of the following is the best example of repeated falls in sea level, giving rise to present-day extensive marshland?",
+   "options": [
+    "Bhitarkanika Mangroves",
+    "Marakkanam Salt Pans",
+    "Naupada Swamp",
+    "Rann of Kutch"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "The Rann of Kutch was once a shallow arm of the Arabian Sea. Repeated uplift and falling of sea level cut it off and left an extensive, seasonally flooded salt marsh. The other options are mangroves, salt pans and a swamp, not sea-level-fall marshland.",
+   "source": "UPSC CSE 2023",
+   "id": "PG1-029"
+  },
+  {
+   "question": "Consider the following statements:\nStatement I: In January, in the Northern Hemisphere, the isotherms bend equatorward while crossing the landmasses, and poleward while crossing the oceans.\nStatement II: In January, the air over the oceans is warmer than that over the landmasses in the Northern Hemisphere.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "Statement I is correct but Statement II is not correct",
+    "Statement I is not correct but Statement II is correct"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Climate",
+   "explanation": "In January, land in the Northern Hemisphere is colder than the ocean, because water retains heat. Isotherms therefore bend equatorward over land and poleward over oceans. Statement II is correct and explains Statement I.",
+   "source": "UPSC CSE 2025",
+   "id": "PG1-030"
+  },
+  {
+   "question": "Which one of the following represents the inner planets?",
+   "options": [
+    "Planets between the sun and the earth",
+    "Planets between the sun and the belt of asteroids",
+    "Planets near the earth",
+    "Planets around the sun"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Astronomy & Earth Motions",
+   "explanation": "The inner (terrestrial) planets are Mercury, Venus, Earth and Mars. They lie between the Sun and the asteroid belt, and are small, dense and rocky. The gas giants lie beyond the asteroid belt.",
+   "source": "CAPF (ACs) Exam 2019",
+   "id": "PG1-031"
+  },
+  {
+   "question": "The distance between two successive crests or troughs of sea waves is called as:",
+   "options": [
+    "wave length",
+    "wave height",
+    "wave frequency",
+    "Fetch"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Oceanography",
+   "explanation": "Wavelength is the horizontal distance between two successive crests or two successive troughs. Wave height is the vertical distance between a crest and the neighbouring trough.",
+   "source": "CAPF (ACs) Exam 2020",
+   "id": "PG1-032"
+  },
+  {
+   "question": "If the equatorial plane of earth is not inclined to its orbit, then:",
+   "options": [
+    "Duration of the year would be longer",
+    "Summer would be warmer",
+    "There would be no change of seasons",
+    "Winter would be longer"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Astronomy & Earth Motions",
+   "explanation": "Seasons are caused by the tilt of the Earth's axis (about 23.5° from the perpendicular to its orbital plane) together with revolution around the Sun. Without this inclination every place would receive nearly the same sunlight all year round and there would be no change of seasons.",
+   "source": "CAPF (ACs) Exam 2019",
+   "id": "PG1-033"
+  },
+  {
+   "question": "With reference to \"Coriolis force\", which of the following statements is/are correct?\n1. It increases with increase in wind velocity.\n2. It is maximum at the poles and is absent at the equator.\nSelect the answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Pressure & Winds",
+   "explanation": "The Coriolis force is proportional to wind speed, so it increases as wind velocity increases. It also depends on latitude: it is zero at the equator and maximum at the poles. Both statements are correct.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-034"
+  },
+  {
+   "question": "With reference to Ocean Mean Temperature (OMT), which of the following statements is/are correct?\n1. OMT is measured up to a depth of 26°C isotherm which is 129 meters in the south-western Indian Ocean during January – March.\n2. OMT collected during January – March can be used in assessing whether the amount of rainfall in monsoon will be less or more than a certain long-term mean.\nSelect the correct answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Oceanography",
+   "explanation": "Statement 1 is not accepted: the depth of the 26°C isotherm varies by place and season, so the specific figure of 129 m is incorrect. Statement 2 is correct: Ocean Mean Temperature in January–March helps forecast whether the monsoon rainfall will be above or below the long-term average.",
+   "source": "UPSC CSE 2020",
+   "id": "PG1-035"
+  },
+  {
+   "question": "With reference to the Indus river system, of the following four rivers, three of them pour into one of them which joins the Indus direct. Among the following, which one is such river that joins the Indus direct?",
+   "options": [
+    "Chenab",
+    "Jhelum",
+    "Ravi",
+    "Sutlej"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "The Jhelum and the Ravi flow into the Chenab. The Chenab joins the Sutlej, and the combined stream (the Panjnad) meets the Indus. So the Sutlej is the river that reaches the Indus directly.",
+   "source": "UPSC CSE 2021",
+   "id": "PG1-036"
+  },
+  {
+   "question": "Which one of the following karst landforms is the largest in size?",
+   "options": [
+    "Polje",
+    "Uvala",
+    "Swallow Hole",
+    "Sink Hole"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "Karst depressions increase in size from swallow holes and sinkholes (dolines) to uvalas, which form when several dolines merge, and finally to poljes, which are very large flat-floored basins up to several kilometres wide. The polje is the largest.",
+   "source": "CAPF (ACs) Exam 2020",
+   "id": "PG1-037"
+  },
+  {
+   "question": "Which of the following are warm ocean currents?",
+   "options": [
+    "Kuroshio and California Current",
+    "North Atlantic Drift and Brazil Current",
+    "Canaries and Benguela Current",
+    "West Wind Drift and Falkland Current"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Oceanography",
+   "explanation": "The North Atlantic Drift and the Brazil Current are warm currents. The Kuroshio is warm but the California Current is cold. The Canaries, Benguela, West Wind Drift and Falkland currents are cold.",
+   "source": "CDS Exam (I) 2020",
+   "id": "PG1-038"
+  },
+  {
+   "question": "Which one of the following can be said to be essentially related to ‘Polar Front Theory’?",
+   "options": [
+    "Anticyclone",
+    "Tropical Cyclone",
+    "Temperate Cyclone",
+    "Inter Tropical Convergence"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "The Polar Front Theory (Bjerknes) explains how temperate (mid-latitude) cyclones form along the polar front, where cold polar air meets warm subtropical air.",
+   "source": "NDA & NA Exam (I) 2019",
+   "id": "PG1-039"
+  },
+  {
+   "question": "Which one of the following river valleys of India is under the influence of intensive gully erosion?",
+   "options": [
+    "Kosi",
+    "Chambal",
+    "Damodar",
+    "Brahmaputra"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "The Chambal valley is the classic example of intense gully erosion in India. The loose alluvium of the Chambal–Yamuna region has been cut into deep ravines or 'badlands'.",
+   "source": "CDS Exam (I) 2019",
+   "id": "PG1-040"
+  },
+  {
+   "question": "Ships from which of the following countries have to cross the Strait of Hormuz to reach out to the Indian Ocean?\n1. Bahrain\n2. Syria\n3. Qatar\n4. Egypt\nSelect the answer using the code given below:",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "2 and 3",
+    "3 and 4"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Oceanography",
+   "explanation": "The Strait of Hormuz connects the Persian Gulf to the Gulf of Oman and the Arabian Sea. Bahrain and Qatar lie inside the Gulf, so their ships must cross it. Syria is on the Mediterranean and Egypt on the Mediterranean and the Red Sea, so they do not need to.",
+   "source": "UPSC CSE 2026",
+   "id": "PG1-041"
+  },
+  {
+   "question": "Consider the following statements:\nStatement-I: Thickness of the troposphere at the equator is much greater as compared to poles.\nStatement-II: At the equator, heat is transported to great heights by strong convectional currents.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+    "Statement-I is correct, but Statement-II is incorrect",
+    "Statement-I is incorrect, but Statement-II is correct"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "The troposphere is about 16–18 km thick at the equator and only about 8 km at the poles. Strong convection currents at the equator carry heat to great heights, so Statement II correctly explains Statement I.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-042"
+  },
+  {
+   "question": "South Arcot and Ramanathapuram receive over 50 percent of their annual rainfall from which one of the following?",
+   "options": [
+    "South-west monsoon",
+    "North-east monsoon",
+    "Bay of Bengal branch of summer monsoon",
+    "Western disturbances"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "The Tamil Nadu coast (South Arcot, Ramanathapuram) lies on the leeward side of the Western Ghats and gets little south-west monsoon rain. It receives more than half of its annual rainfall from the north-east (retreating) monsoon in October–December.",
+   "source": "CDS Exam (II) 2018",
+   "id": "PG1-043"
+  },
+  {
+   "question": "Identify the river of the Indian sub-continent on the basis of the following information:\n1. It has an antecedent drainage system.\n2. It flows through three countries.\n3. It originates in the Tibetan Plateau and is an important river for irrigation.\n4. It does not form distributaries.\nSelect the answer from the following:",
+   "options": [
+    "Brahmaputra",
+    "Indus",
+    "Sutlej",
+    "Teesta"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "The Sutlej rises near Rakshastal in the Tibetan plateau, cuts across the Himalaya in an antecedent course, flows through China, India and Pakistan, is important for irrigation, and has no distributaries. The Indus and Brahmaputra both form distributaries, and the Teesta flows through only two countries.",
+   "source": "UPSC CSE 2026",
+   "id": "PG1-044"
+  },
+  {
+   "question": "Consider the following countries:\nI. Bolivia\nII. Brazil\nIII. Colombia\nIV. Ecuador\nV. Paraguay\nVI. Venezuela\nThe Andes mountains pass through how many of the above countries?",
+   "options": [
+    "Only two",
+    "Only three",
+    "Only four",
+    "Only five"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "World Physical Features",
+   "explanation": "The Andes run through Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina. Of the countries listed, Bolivia, Colombia, Ecuador and Venezuela have the Andes. Brazil and Paraguay do not.",
+   "source": "UPSC CSE 2025",
+   "id": "PG1-045"
+  },
+  {
+   "question": "With reference to river Teesta, consider the following statements:\n1. The source of river Teesta is the same as that of Brahmaputra but it flows through Sikkim.\n2. River Rangeet originates in Sikkim and it is a tributary of river Teesta.\n3. River Teesta flows into Bay of Bengal on the border of India and Bangladesh.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "The Teesta rises in the Sikkim Himalaya (Tso Lhamo/Pauhunri area), not from the same source as the Brahmaputra, so Statement 1 is wrong. The Rangeet is a tributary of the Teesta, so Statement 2 is correct. The Teesta joins the Brahmaputra (Jamuna) in Bangladesh and does not flow directly into the Bay of Bengal, so Statement 3 is wrong.",
+   "source": "UPSC CSE 2017",
+   "id": "PG1-046"
+  },
+  {
+   "question": "Consider the following countries:\n1. Finland\n2. Germany\n3. Norway\n4. Russia\nHow many of the above countries have a border with the North Sea?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "World Physical Features",
+   "explanation": "Germany and Norway have a coast on the North Sea. Finland and Russia do not, so only two countries qualify.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-047"
+  },
+  {
+   "question": "Which of the following is/are correct inference/inferences from isothermal maps in the month of January?\n1. The isotherms deviate to the north over the ocean and to the south over the continent.\n2. The presence of cold ocean currents, Gulf Stream and North Atlantic Drift, make the North Atlantic Ocean colder and the isotherms bend towards the north.\nSelect the answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Climate",
+   "explanation": "In January, isotherms bend north over warm oceans and south over cold continents, so Statement 1 is correct. The Gulf Stream and North Atlantic Drift are warm currents, not cold ones, so Statement 2 is wrong.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-048"
+  },
+  {
+   "question": "Consider the following statements:\nStatement-I: Rainfall is one of the reasons for weathering of rocks.\nStatement II: Rain water contains carbon dioxide in solution.\nStatement-III: Rain water contains atmospheric oxygen.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement-II and Statement-III are correct and both of them explain Statement-I",
+    "Both Statement-II and Statement-III are correct, but only one of them explains Statement-I",
+    "Only one of the Statements II and III is correct and that explains Statement-I",
+    "Neither Statement-II nor Statement-III is correct"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "Rain water dissolves carbon dioxide to form weak carbonic acid, which dissolves limestone and other rocks. It also carries dissolved oxygen, which oxidises iron-bearing minerals. Both Statements II and III are correct and both explain how rainfall causes weathering.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-049"
+  },
+  {
+   "question": "Consider the following statements:\nStatement-I: The atmosphere is heated more by incoming solar radiation than by terrestrial radiation.\nStatement-II: Carbon dioxide and other greenhouse gases in the atmosphere are good absorbers of long wave radiation.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct, but Statement-II does not explain Statement-I",
+    "Statement-I is correct, but Statement-II is incorrect",
+    "Statement-I is incorrect, but Statement-II is correct"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "The atmosphere is largely transparent to incoming short-wave solar radiation. It is heated mainly by the long-wave terrestrial radiation re-emitted from the Earth's surface, so Statement I is wrong. Carbon dioxide and other greenhouse gases absorb long-wave radiation well, so Statement II is correct.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-050"
+  },
+  {
+   "question": "With reference to India, Didwana, Kuchaman, Sargol and Khatu are the names of",
+   "options": [
+    "glaciers",
+    "mangrove areas",
+    "Ramsar sites",
+    "saline lakes"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "Didwana, Kuchaman, Sargol and Khatu are saline lakes in the arid regions of Rajasthan.",
+   "source": "UPSC CSE 2021",
+   "id": "PG1-051"
+  },
+  {
+   "question": "With reference to the Himalayan rivers joining the Ganga downstream of Prayagraj from West to East, which one of the following sequences is correct?",
+   "options": [
+    "Ghaghara - Gomati - Gandak - Kosi",
+    "Gomati - Ghaghara - Gandak - Kosi",
+    "Ghaghara - Gomati - Kosi – Gandak",
+    "Gomati - Ghaghara - Kosi - Gandak"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "Downstream of Prayagraj, the Himalayan tributaries join the Ganga from west to east in this order: the Gomti, the Ghaghara, the Gandak and the Kosi.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-052"
+  },
+  {
+   "question": "Which one of the following materials contains calcium?",
+   "options": [
+    "China clay",
+    "Corundum",
+    "Gypsum",
+    "Talc"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Rocks & Minerals",
+   "explanation": "Gypsum is hydrated calcium sulphate (CaSO₄·2H₂O), so it contains calcium. China clay (kaolin) is a hydrated aluminium silicate, corundum is aluminium oxide, and talc is a magnesium silicate.",
+   "source": "",
+   "id": "PG1-053"
+  },
+  {
+   "question": "The largest geographical area of India is covered by which one of the following types of soils?",
+   "options": [
+    "Inceptisols",
+    "Entisols",
+    "Alfisols",
+    "Vertisols"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Soils",
+   "explanation": "Inceptisols are the most widespread soil order in India, covering about 39% of the area, and include much of the Indo-Gangetic alluvium.",
+   "source": "CDS Exam (II) 2020",
+   "id": "PG1-054"
+  },
+  {
+   "question": "Which one of the following is an artificial lake?",
+   "options": [
+    "Kodaikanal (Tamil Nadu)",
+    "Kolleru (Andhra Pradesh)",
+    "Nainital (Uttarakhand)",
+    "Renuka (Himachal Pradesh)"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "Kodaikanal Lake in Tamil Nadu is an artificial lake built in 1863. Kolleru is a natural freshwater lake. Nainital and Renuka are natural lakes.",
+   "source": "UPSC CSE 2018",
+   "id": "PG1-055"
+  },
+  {
+   "question": "The Isotherm Line, which divides India North-South in almost two equal parts in the month of January, is",
+   "options": [
+    "10 °C",
+    "25 °C",
+    "15 °C",
+    "20 °C"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Climate",
+   "explanation": "In January the 20°C isotherm runs roughly east–west across central India, dividing the country into a cooler north and a warmer south.",
+   "source": "CDS Exam (II) 2020",
+   "id": "PG1-056"
+  },
+  {
+   "question": "Which one of the following is not an igneous rock?",
+   "options": [
+    "Granite",
+    "Gneiss",
+    "Pumice",
+    "Basalt"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Rocks & Minerals",
+   "explanation": "Granite, basalt and pumice form from cooled magma or lava, so they are igneous rocks. Gneiss is a metamorphic rock, formed when granite or sedimentary rocks are changed by heat and pressure.",
+   "source": "CAPF (ACs) Exam 2018",
+   "id": "PG1-057"
+  },
+  {
+   "question": "Consider the following statements:\nI. Anadyr in Siberia and Nome in Alaska are a few kilometers from each other, but when people are waking up and getting set for breakfast in these cities, it would be different days.\nII. When it is Monday in Anadyr, it is Tuesday in Nome.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Astronomy & Earth Motions",
+   "explanation": "Anadyr (Russia) lies just west of the International Date Line and Nome (Alaska) just east of it, so they are a few kilometres apart but on different calendar dates; Statement I is correct. Moving west across the line adds a day, so when it is Monday in Nome it is already Tuesday in Anadyr. Statement II reverses this, so it is wrong.",
+   "source": "UPSC CSE 2025",
+   "id": "PG1-058"
+  },
+  {
+   "question": "Consider the following rivers:\n1. Brahmani\n2. Nagavali\n3. Subarnarekha\n4. Vamsadhara\nWhich of the above rise from the Eastern Ghats?",
+   "options": [
+    "1 and 2",
+    "2 and 4",
+    "3 and 4",
+    "1 and 3"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "The Nagavali and the Vamsadhara rise in the Eastern Ghats of Odisha. The Brahmani is formed by the Koel and the Sankh, and the Subarnarekha rises on the Chota Nagpur plateau.",
+   "source": "UPSC CSE 2021",
+   "id": "PG1-059"
+  },
+  {
+   "question": "Consider the following pairs:\nRiver — Flows into\n1. Mekong — Andaman Sea\n2. Thames — Irish Sea\n3. Volga — Caspian Sea\n4. Zambezi — Indian Ocean\nWhich of the pairs given above are correctly matched?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "3 and 4 only",
+    "1, 2 and 4 only"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "World Physical Features",
+   "explanation": "The Mekong flows into the South China Sea, not the Andaman Sea. The Thames flows into the North Sea, not the Irish Sea. The Volga flows into the Caspian Sea and the Zambezi into the Indian Ocean, so only pairs 3 and 4 are correct.",
+   "source": "UPSC CSE 2020",
+   "id": "PG1-060"
+  },
+  {
+   "question": "Which one of the following places does not fall on leeward slope?",
+   "options": [
+    "Pune",
+    "Bengaluru",
+    "Leh",
+    "Mangaluru"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "Mangaluru is on the Western Ghats' western (windward) side and gets heavy monsoon rain. Pune, Bengaluru and Leh lie in the rain shadow on leeward slopes.",
+   "source": "CDS Exam (II) 2018",
+   "id": "PG1-061"
+  },
+  {
+   "question": "Which one of the following statement is not correct?",
+   "options": [
+    "Mahogany is a timber species of Tropical Rainforest.",
+    "Chaparral vegetation is found in Taiga climate.",
+    "Lichens are predominantly found in Tundra region.",
+    "Sal is a representative species of Moist Deciduous Forest."
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Natural Vegetation",
+   "explanation": "Chaparral is a Mediterranean scrub vegetation, not found in the Taiga (a cold coniferous forest climate). The other statements are correct: mahogany in tropical rain forests, lichens in tundra, and sal in moist deciduous forests.",
+   "source": "CAPF (ACs) Exam 2020",
+   "id": "PG1-062"
+  },
+  {
+   "question": "Consider the following statements:\n1. In the tropical zone, the western sections of the oceans are warmer than the eastern sections owing to the influence of trade winds.\n2. In the temperate zone, westerlies make the eastern sections of oceans warmer than the western sections.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Oceanography",
+   "explanation": "In the tropics, trade winds blow warm surface water westward, so the western parts of oceans are warmer. In the temperate zone, the westerlies carry warm water to the eastern parts of oceans, making them warmer than the western parts. Both statements are correct.",
+   "source": "UPSC CSE 2021",
+   "id": "PG1-063"
+  },
+  {
+   "question": "Which of the following is/are tributary/tributaries of Brahmaputra?\n1. Dibang\n2. Kameng\n3. Lohit\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "Dibang, Lohit and Kameng (Jia Bhareli) are all left-bank tributaries of the Brahmaputra in Arunachal Pradesh and Assam.",
+   "source": "UPSC CSE 2016",
+   "id": "PG1-064"
+  },
+  {
+   "question": "Consider the following pairs:\nPeak — Mountains\n1. Namcha Barwa — Garhwal Himalaya\n2. Nanda Devi — Kumaon Himalaya\n3. Nokrek — Sikkim Himalaya\nWhich of the pairs given above is/are correctly matched?",
+   "options": [
+    "1 and 2",
+    "2 only",
+    "1 and 3",
+    "3 only"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "Namcha Barwa is in the eastern Himalaya (Tibet), not the Garhwal Himalaya, so pair 1 is wrong. Nanda Devi is in the Kumaon Himalaya, so pair 2 is correct. Nokrek is in the Garo Hills of Meghalaya, not Sikkim, so pair 3 is wrong. Only pair 2 is correct.",
+   "source": "UPSC CSE 2022",
+   "id": "PG1-065"
+  },
+  {
+   "question": "Consider the following statements:\n1. Jet streams occur in the Northern Hemisphere only.\n2. Only some cyclones develop an eye.\n3. The temperature inside the eye of a cyclone is nearly 10°C lesser than that of the surroundings.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "2 only",
+    "1 and 3 only"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "Jet streams occur in both hemispheres, so Statement 1 is wrong. Only tropical cyclones, which are intense, develop a clear eye, so Statement 2 is correct. The air in the eye is warmer than its surroundings, not cooler, so Statement 3 is wrong.",
+   "source": "UPSC CSE 2020",
+   "id": "PG1-066"
+  },
+  {
+   "question": "Which one of the following is not a major tectonic plate?",
+   "options": [
+    "Saudi Arabian plate",
+    "Antarctica and the surrounding oceanic plate",
+    "India-Australia-New Zealand plate",
+    "Pacific plate"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Interior & Plate Tectonics",
+   "explanation": "The major plates include the Pacific, North American, South American, Eurasian, African, Indo-Australian and Antarctic plates. The Arabian (Saudi Arabian) plate is a minor plate, so it is the odd one out.",
+   "source": "CDS Exam (II) 2020",
+   "id": "PG1-067"
+  },
+  {
+   "question": "Consider the following statements:\n1. High clouds primarily reflect solar radiation and cool the surface of the Earth.\n2. Low clouds have a high absorption of infrared radiation emanating from the Earth's surface and thus cause warming effect.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "Both statements have the effect reversed. High, thin (cirrus) clouds let sunlight through but trap outgoing infrared radiation, so they warm the surface. Low, thick clouds reflect a lot of sunlight back to space, so they mainly cool the surface.",
+   "source": "UPSC CSE 2022",
+   "id": "PG1-068"
+  },
+  {
+   "question": "Siachen Glacier is situated to the",
+   "options": [
+    "East of Aksai Chin",
+    "East of Leh",
+    "North of Gilgit",
+    "North of Nubra Valley"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "The Siachen glacier lies in the Karakoram, north of the Nubra valley, and is the source of the Nubra river.",
+   "source": "UPSC CSE 2020",
+   "id": "PG1-069"
+  },
+  {
+   "question": "Which one of the following is a part of the Congo Basin?",
+   "options": [
+    "Cameroon",
+    "Nigeria",
+    "South Sudan",
+    "Uganda"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "World Physical Features",
+   "explanation": "Cameroon lies partly in the Congo Basin. Nigeria is drained by the Niger and Benue, while South Sudan and Uganda belong mainly to the Nile basin.",
+   "source": "UPSC CSE 2023",
+   "id": "PG1-070"
+  },
+  {
+   "question": "Which one of the following may be the true characteristic of cyclones?",
+   "options": [
+    "Temperate cyclones move from west to east with westerlies whereas tropical cyclones follow trade winds.",
+    "The front side of cyclone is known as the ‘eye of cyclone’.",
+    "Cyclones possess a centre of high pressure surrounded by closed isobars.",
+    "Hurricanes are well-known tropical cyclones which develop over mid-latitudes."
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "Temperate cyclones move from west to east with the westerlies, while tropical cyclones move from east to west with the trade winds. The other options are wrong: the eye is the centre of a tropical cyclone, a cyclone has a low-pressure centre, and hurricanes are tropical cyclones.",
+   "source": "CDS Exam (I) 2019",
+   "id": "PG1-071"
+  },
+  {
+   "question": "Consider the following information:\nRegion — Mountain range — Type of mountain\n1. Central Asia — Vosges — Fold mountain\n2. Europe — Alps — Block mountain\n3. North America — Appalachians — Fold mountain\n4. South America — Andes — Fold mountain\nIn how many of the above rows is the information correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "The Vosges is a block (rift) mountain in Europe, not a fold mountain in Central Asia, so row 1 is wrong. The Alps are young fold mountains, not block mountains, so row 2 is wrong. The Appalachians (old fold mountains) and the Andes (young fold mountains) are correctly matched. Only two rows are correct.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-072"
+  },
+  {
+   "question": "Which of the following is geographically closest to Great Nicobar?",
+   "options": [
+    "Sumatra",
+    "Borneo",
+    "Java",
+    "Sri Lanka"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "Great Nicobar's southern tip, Indira Point, is only about 150 km from Sumatra (Indonesia). Java, Borneo and Sri Lanka are all much further away.",
+   "source": "UPSC CSE 2017",
+   "id": "PG1-073"
+  },
+  {
+   "question": "Consider the following statements regarding laterite soils of India:\n1. Laterite soils are generally red in colour.\n2. Laterite soils are rich in nitrogen and potash.\n3. Laterite soils are well developed in Rajasthan and UP.\n4. Tapioca and cashew nuts grow well in this soil.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2, 3 and 4",
+    "1 and 4 only",
+    "1, 2 and 4"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Soils",
+   "explanation": "Laterite soils are red because of iron oxides. They are poor in nitrogen, phosphorus and potash because heavy rain leaches them. They occur in the Western Ghats, Kerala and Karnataka, not in Rajasthan and UP. Tapioca and cashew grow well in them.",
+   "source": "CDS Exam (I) 2016",
+   "id": "PG1-074"
+  },
+  {
+   "question": "With reference to the climate of Andaman and Nicobar Islands, which of the following statements is/are correct?\n1. The climate can be defined as a humid, tropical coastal climate.\n2. It receives rainfall from both South-west monsoon and North-east monsoon.\n3. Maximum precipitation is between December and May.\nSelect the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "3 only"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Climate",
+   "explanation": "The Andaman and Nicobar Islands are close to the equator and have a humid tropical coastal climate (Statement 1 is correct). They receive rain from both the south-west monsoon (May–September) and the north-east monsoon (October–December), so Statement 2 is correct. The wettest period runs from May to December, not December to May, so Statement 3 is wrong.",
+   "source": "UPSC CSE 2026",
+   "id": "PG1-075"
+  },
+  {
+   "question": "Which one of the following is not a process of chemical weathering?",
+   "options": [
+    "Solution",
+    "Carbonation",
+    "Oxidation",
+    "Exfoliation"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "Exfoliation is physical weathering: rock sheets peel off because of temperature changes and pressure release. Solution, carbonation and oxidation are all chemical weathering processes.",
+   "source": "NDA & NA Exam (II) 2018",
+   "id": "PG1-076"
+  },
+  {
+   "question": "According to Koppen’s climatic classifications of India, Great Northern Plains are represented by:",
+   "options": [
+    "Cwg Climate",
+    "Aw Climate",
+    "Amw Climate",
+    "As Climate"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Climate",
+   "explanation": "The Great Northern Plains have a Cwg climate under Köppen's scheme: a dry winter (w), a hot summer with monsoon rain, and a temperature peak before the rains (g). Aw is the tropical savanna climate of the peninsula, and Amw and As are different monsoon and Coromandel-coast types.",
+   "source": "CAPF (ACs) Exam 2020",
+   "id": "PG1-077"
+  },
+  {
+   "question": "Consider the following trees:\n1. Jackfruit (Artocarpus heterophyllus)\n2. Mahua (Madhuca indica)\n3. Teak (Tectona grandis)\nHow many of the above are deciduous trees?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Natural Vegetation",
+   "explanation": "Mahua and teak shed their leaves in the dry season and are deciduous. Jackfruit is an evergreen tree.",
+   "source": "UPSC CSE 2023",
+   "id": "PG1-078"
+  },
+  {
+   "question": "In the Hadley cell thermal circulation, air rises up and finally descends at:",
+   "options": [
+    "inter tropical convergence zone",
+    "doldrums",
+    "subtropical high-pressure cells",
+    "equatorial troughs"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Pressure & Winds",
+   "explanation": "In the Hadley cell, air rises at the Inter-Tropical Convergence Zone (equatorial low), flows poleward at high altitude, and sinks at about 30° N/S, the subtropical high-pressure belts. It then returns to the equator as trade winds.",
+   "source": "CDS Exam (I) 2020",
+   "id": "PG1-079"
+  },
+  {
+   "question": "Consider the following pairs:\nGlacier — River\n1. Bandarpunch: Yamuna\n2. Bara Shigri: Chenab\n3. Milam: Mandakini\n4. Siachen: Nubra\n5. Zemu: Manas\nWhich of the pairs given above are correctly matched?",
+   "options": [
+    "1, 2 and 4",
+    "1, 3 and 4",
+    "2 and 5",
+    "3 and 5"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "Bandarpunch feeds the Yamuna, Bara Shigri is a Chenab glacier, and the Siachen glacier is the source of the Nubra. Milam feeds the Gori Ganga, not the Mandakini, and Zemu feeds the Teesta, not the Manas. So pairs 1, 2 and 4 are correct.",
+   "source": "UPSC CSE 2019",
+   "id": "PG1-080"
+  },
+  {
+   "question": "On 21st June, the Sun",
+   "options": [
+    "does not set below the horizon at the Arctic Circle",
+    "does not set below the horizon at the Antarctic Circle",
+    "shines vertically overhead at noon on the Equator",
+    "shines vertically overhead at the Tropic of Capricorn"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Astronomy & Earth Motions",
+   "explanation": "21 June is the June (summer) solstice. The Sun is vertically overhead at the Tropic of Cancer (23.5°N), the North Pole is tilted towards the Sun, and the Arctic Circle has about 24 hours of daylight, so the Sun does not set below the horizon there. The Antarctic Circle has the opposite (polar night), and the Sun is overhead at the Equator only at the equinoxes.",
+   "source": "UPSC CSE 2019",
+   "id": "PG1-081"
+  },
+  {
+   "question": "Which one of the following is the youngest mountain range of India?",
+   "options": [
+    "Himadri Range",
+    "Aravally Range",
+    "Western Ghat",
+    "Vindhya Range"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "The Himalayas, whose northernmost and highest range is the Himadri (Greater Himalaya), are young fold mountains still rising. The Aravallis, the Western Ghats and the Vindhyas are much older.",
+   "source": "",
+   "id": "PG1-082"
+  },
+  {
+   "question": "Which one of the following is applicable to collision- coalescence process of precipitation?",
+   "options": [
+    "Clouds which do not extend beyond the freezing level.",
+    "Clouds which extend beyond the freezing level.",
+    "All types of clouds.",
+    "Cirrocumulus cloud."
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "The collision–coalescence process works in warm clouds, which do not extend above the freezing level. Droplets of different sizes collide and merge until they are heavy enough to fall. Clouds that extend above the freezing level produce rain mainly by the ice-crystal (Bergeron) process.",
+   "source": "CDS Exam (I) 2018",
+   "id": "PG1-083"
+  },
+  {
+   "question": "Which of the following statements with reference to Lake Turkana is/are correct?\n1. It is the largest desert lake in the world.\n2. The lake is situated in South Sudan along the eastern fringe of the Sahara desert.\n3. The lake is listed as a UNESCO World Heritage Site and is also referred to as the 'Jade Sea'.\nSelect the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "World Physical Features",
+   "explanation": "Lake Turkana, the largest desert lake in the world, is a UNESCO World Heritage Site and is called the 'Jade Sea'. But it lies in northern Kenya (with its northern tip in Ethiopia), not in South Sudan, so Statement 2 is wrong.",
+   "source": "UPSC CSE 2026",
+   "id": "PG1-084"
+  },
+  {
+   "question": "Stalactite, stalagmite and pillars are the depositional landforms of:",
+   "options": [
+    "running water",
+    "wind",
+    "glacier",
+    "underground water"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "In limestone regions, groundwater dissolves calcium carbonate and deposits it again inside caves. Stalactites hang from the roof, stalagmites grow up from the floor, and pillars form when the two join. These are depositional features of underground water.",
+   "source": "NDA & NA Exam (II) 2019",
+   "id": "PG1-085"
+  },
+  {
+   "question": "Consider the following:\n1. Pyroclastic debris\n2. Ash and dust\n3. Nitrogen compounds\n4. Sulphur compounds\nHow many of the above are products of volcanic eruptions?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Interior & Plate Tectonics",
+   "explanation": "Volcanic eruptions throw out solid pyroclastic debris (bombs, lapilli), ash and dust, and gases including nitrogen compounds and sulphur compounds (SO₂, H₂S). All four are products of eruptions.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-086"
+  },
+  {
+   "question": "Consider the following tributaries of the River Yamuna and arrange them from West to East:\n1. Betwa\n2. Ken\n3. Sindh\n4. Chambal\nSelect the correct answer using the code given below:",
+   "options": [
+    "4, 3, 1 and 2",
+    "1, 2, 3 and 4",
+    "3, 2, 1 and 4",
+    "2, 3, 1 and 4"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Indian Drainage",
+   "explanation": "Moving from west to east, the Yamuna's right-bank tributaries are the Chambal, Sindh, Betwa and Ken.",
+   "source": "",
+   "id": "PG1-087"
+  },
+  {
+   "question": "Consider the following statements:\nStatement-I: The soil in tropical rain forests is rich in nutrients.\nStatement-II: The high temperature and moisture of tropical rain forests cause dead organic matter in the soil to decompose quickly.\nWhich one of the following is correct in respect of the above statements?",
+   "options": [
+    "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I",
+    "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Natural Vegetation",
+   "explanation": "Tropical rain-forest soils are actually poor in nutrients, because heavy rain leaches them and most nutrients are held in the living biomass. So Statement I is wrong. Heat and moisture make dead matter decompose rapidly, so Statement II is correct.",
+   "source": "UPSC CSE 2023",
+   "id": "PG1-088"
+  },
+  {
+   "question": "Which one of the following minerals is not a naturally occurring silicate?",
+   "options": [
+    "Feldspar",
+    "Zeolite",
+    "Mica",
+    "Bauxite"
+   ],
+   "correct": "D",
+   "subject": "Geography",
+   "topic": "Rocks & Minerals",
+   "explanation": "Feldspar, mica and zeolite are silicate minerals. Bauxite is a mixture of hydrated aluminium oxides and hydroxides and is the main ore of aluminium, so it is not a silicate.",
+   "source": "CAPF (ACs) Exam 2020",
+   "id": "PG1-089"
+  },
+  {
+   "question": "Match List-I with List-II and select the correct answer using the code given below the lists:\nList-I (Landform)\nA. Loess\nB. Tombolo\nC. Point bars\nD. Moraines\nList-II (Agent of deposition)\n1. Wind\n2. Glacier\n3. River\n4. Sea",
+   "options": [
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Geomorphology & Landforms",
+   "explanation": "Loess is wind-deposited fine silt. A tombolo is a sand bar joining an island to the mainland, deposited by the sea. Point bars are deposited by rivers on the inner bank of meanders. Moraines are glacial deposits. The correct match is A-1, B-4, C-3, D-2.",
+   "source": "CAPF (ACs) Exam 2019",
+   "id": "PG1-090"
+  },
+  {
+   "question": "Consider the following statements:\nI. Without the atmosphere, temperature would be well below freezing point everywhere on the Earth’s surface.\nII. Heat absorbed and trapped by the atmosphere maintains our planet’s average temperature.\nIII. Atmosphere’s gases, like carbon dioxide, are particularly good at absorbing and trapping radiation.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and III only",
+    "I and II only",
+    "I, II and III",
+    "II and III only"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "Without the atmosphere the average surface temperature would be about −18°C, well below freezing. The atmosphere absorbs and traps heat, which keeps the Earth warm, and gases such as carbon dioxide are especially good at absorbing and trapping long-wave radiation. All three statements are correct.",
+   "source": "UPSC CSE 2025",
+   "id": "PG1-091"
+  },
+  {
+   "question": "Doldrums are:\n1. Equatorial calms\n2. Calm and light winds\n3. Roaring Forties\n4. Variable both in position and in extent\nSelect the correct answer using the code given below:",
+   "options": [
+    "1, 2 and 4",
+    "2 and 3 only",
+    "1 and 3",
+    "2, 3 and 4"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Pressure & Winds",
+   "explanation": "Doldrums are the equatorial belt of calms and light, variable winds, where trade winds converge and air rises. Their position and extent shift with the seasons. The Roaring Forties are strong westerlies at about 40°S, so statement 3 is wrong.",
+   "source": "CAPF (ACs) Exam 2019",
+   "id": "PG1-092"
+  },
+  {
+   "question": "With reference to agricultural soils, consider the following statements:\n1. A high content of organic matter in soil drastically reduces its water holding capacity.\n2. Soil does not play any role in the sulphur cycle.\n3. Irrigation over a period of time can contribute to the salinization of some agricultural lands.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Soils",
+   "explanation": "More organic matter increases soil's water-holding capacity, so Statement 1 is wrong. Soil bacteria are part of the sulphur cycle, so Statement 2 is wrong. Irrigation can raise salt levels and cause salinisation, so Statement 3 is correct.",
+   "source": "UPSC CSE 2018",
+   "id": "PG1-093"
+  },
+  {
+   "question": "Consider the following statements:\n1. The Barren Island volcano is an active volcano located in the Indian territory.\n2. Barren Island lies about 140 km east of Great Nicobar.\n3. The last time the Barren Island volcano erupted was in 1991 and it has remained inactive since then.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3",
+    "3 only",
+    "1 and 3"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Interior & Plate Tectonics",
+   "explanation": "Barren Island, in the Andaman Sea, is India's only active volcano, so Statement 1 is correct. It lies about 140 km north-east of Port Blair, not east of Great Nicobar, so Statement 2 is wrong. It has erupted several times since 1991 (for example in 2005 and 2017), so Statement 3 is wrong.",
+   "source": "UPSC CSE 2018",
+   "id": "PG1-094"
+  },
+  {
+   "question": "Why are dewdrops not formed on a cloudy night?",
+   "options": [
+    "Clouds absorb the radiation released from the Earth's surface.",
+    "Clouds reflect back the Earth's radiation.",
+    "The Earth's surface would have low temperature on cloudy nights.",
+    "Clouds deflect the blowing wind to ground level."
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Clouds, Rainfall & Cyclones",
+   "explanation": "Dew forms when the ground cools below the dew point on a clear, still night. On a cloudy night, clouds send the Earth's outgoing radiation back to the surface, so the ground stays warm and dew does not form.",
+   "source": "UPSC CSE 2019",
+   "id": "PG1-095"
+  },
+  {
+   "question": "Which one of the following is considered as the deepest point of the oceans?",
+   "options": [
+    "Tonga Trench",
+    "Mariana Trench",
+    "Philippine Trench",
+    "Kermadec Trench"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Oceanography",
+   "explanation": "The Mariana Trench in the western Pacific, with the Challenger Deep at about 11,000 m, is the deepest known point in the oceans.",
+   "source": "CDS Exam (II) 2020",
+   "id": "PG1-096"
+  },
+  {
+   "question": "The maximum concentration of ozone is found in which of the following?",
+   "options": [
+    "Troposphere",
+    "Mesosphere",
+    "Stratosphere",
+    "Exosphere"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "The ozone layer lies in the stratosphere (roughly 15–35 km), which holds about 90% of atmospheric ozone. It absorbs harmful ultraviolet radiation.",
+   "source": "",
+   "id": "PG1-097"
+  },
+  {
+   "question": "Match List-I with List-II and select the correct answer using the code given below the lists:\nList-I (Peak)\nA. Anaimudi\nB. Doddabetta\nC. Dhupgarh\nD. Guru Shikhar\nList-II (Hill range)\n1. Nilgiri\n2. Satpura\n3. Aravali\n4. Annamalai",
+   "options": [
+    "A-3, B-2, C-1, D-4",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-2, C-1, D-3"
+   ],
+   "correct": "C",
+   "subject": "Geography",
+   "topic": "Indian Physiography",
+   "explanation": "Anaimudi is the highest peak of the Annamalai Hills, Doddabetta of the Nilgiris, Dhupgarh of the Satpuras and Guru Shikhar of the Aravallis. The correct match is A-4, B-1, C-2, D-3.",
+   "source": "CDS Exam (II) 2019",
+   "id": "PG1-098"
+  },
+  {
+   "question": "In the northern hemisphere, the longest day of the year normally occurs in the:",
+   "options": [
+    "First half of the month of June",
+    "Second half of the month of June",
+    "First half of the month of July",
+    "Second half of the month of July"
+   ],
+   "correct": "B",
+   "subject": "Geography",
+   "topic": "Astronomy & Earth Motions",
+   "explanation": "The longest day in the Northern Hemisphere falls on the June solstice, around 20–21 June, which is in the second half of June. After it, days shorten steadily until the December solstice.",
+   "source": "UPSC CSE 2022",
+   "id": "PG1-099"
+  },
+  {
+   "question": "With reference to \"water vapour\", which of the following statements is/are correct?\n1. It is a gas, the amount of which decreases with altitude.\n2. Its percentage is maximum at the poles.\nSelect the answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correct": "A",
+   "subject": "Geography",
+   "topic": "Atmosphere & Heat Budget",
+   "explanation": "Water vapour is a gas whose amount decreases with altitude because most of it stays near the surface. It is highest (up to about 4% of air by volume) in warm, moist equatorial regions and lowest over the cold poles, so Statement 2 is wrong.",
+   "source": "UPSC CSE 2024",
+   "id": "PG1-100"
+  }
+ ]
+}

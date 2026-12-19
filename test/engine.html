@@ -892,7 +892,7 @@
 <div id="results-screen">
   <header class="rs-nav">
     <a class="rs-logo" href="../index.html" aria-label="UPSC A2Z home"><span class="rs-logo-i" aria-hidden="true">📋</span><span class="rs-logo-t">UPSC <b>A2Z</b></span></a>
-    <nav><a href="../student-dashboard.html">My Results</a><a href="../PYQ/index.html">PYQ Hub</a><a href="../test/">Official Papers</a></nav>
+    <nav><a href="../student-dashboard.html">My Results</a><a href="../test-series/">Test Series</a><a href="../PYQ/index.html">PYQ Hub</a><a href="../test/">Official Papers</a></nav>
   </header>
   <div class="rs-wrap">
     <div class="rs-title"><h1 id="results-title">UPSC Prelims — GS Paper I</h1><p id="results-sub">Results & Analysis</p></div>
@@ -966,14 +966,17 @@ async function init() {
   const year = params.get('year') || '2016';
   const mode = params.get('mode');
   const topic = params.get('topic');
-  const isTopicMode = mode === 'practice' && !!topic;
+  // Test-series tests (?series=slug) reuse the topic-practice path; slug is whitelisted before it touches a URL.
+  const seriesParam = params.get('series');
+  const series = /^[a-z0-9-]+$/.test(seriesParam || '') ? seriesParam : null;
+  const isTopicMode = !!series || (mode === 'practice' && !!topic);
 
   // Determine data path — works both locally and on netlify.
   // Topic-wise practice tests load from data/topics/{topicname}.json instead
   // of the full year paper. Topic files live flat (no subject subfolder), so
   // a "polity/dpsp" topic param needs just its last segment ("dpsp").
-  const topicFileName = isTopicMode ? topic.split('/').pop() : null;
-  const dataPath = isTopicMode ? `../data/topics/${topicFileName}.json` : `../data/${year}.json`;
+  const topicFileName = series || (isTopicMode ? topic.split('/').pop() : null);
+  const dataPath = series ? `../data/test-series/${series}.json` : isTopicMode ? `../data/topics/${topicFileName}.json` : `../data/${year}.json`;
 
   try {
     const res = await fetch(dataPath);
@@ -982,7 +985,7 @@ async function init() {
 
     State.questions = data.questions;
     State.mode = isTopicMode ? 'practice' : null;
-    State.topic = isTopicMode ? topic : null;
+    State.topic = isTopicMode && !series ? topic : null;
     State.markingScheme = data.markingScheme || State.markingScheme;
 
     // Topic JSON has no totalQuestions/totalMarks — derive them.
@@ -992,7 +995,7 @@ async function init() {
     if (isTopicMode) {
       State.year = null;
       State.paper = null;
-      State.saveKeyId = `topic:${topicFileName}`;
+      State.saveKeyId = series ? `series:${series}` : `topic:${topicFileName}`;
 
       // Topic JSON's duration is 0 (untimed data) — give practice tests a
       // sensible computed duration instead of the year-paper timer breaking
@@ -1001,16 +1004,16 @@ async function init() {
         ? data.duration
         : Math.max(300, Math.round(State.totalQuestions * 90));
 
-      const heading = `${data.subject || 'Practice'} — ${data.topic || topicFileName}`;
+      const heading = series ? (data.title || topicFileName) : `${data.subject || 'Practice'} — ${data.topic || topicFileName}`;
       document.getElementById('intro-title').textContent = heading;
       document.getElementById('intro-subtitle').textContent = `${State.totalQuestions} Questions · ${State.totalMarks} Marks · ${Math.floor(computedDuration/3600)}h ${Math.floor((computedDuration%3600)/60)}m`;
       document.getElementById('ic-qs').textContent = State.totalQuestions;
       document.getElementById('ic-marks').textContent = State.totalMarks;
       document.getElementById('ic-time').textContent = `${Math.floor(computedDuration/3600)}:${String(Math.floor((computedDuration%3600)/60)).padStart(2,'0')}`;
       document.getElementById('test-paper-title').textContent = heading;
-      document.getElementById('test-paper-sub').textContent = `Topic Practice · ${State.totalQuestions} Qs`;
+      document.getElementById('test-paper-sub').textContent = `${series ? 'Test Series' : 'Topic Practice'} · ${State.totalQuestions} Qs`;
       document.getElementById('results-title').textContent = heading;
-      document.title = `${data.topic || topicFileName} Practice Test – UPSC A2Z`;
+      document.title = series ? `${heading} – Test Series – UPSC A2Z` : `${data.topic || topicFileName} Practice Test – UPSC A2Z`;
 
       // Fix: canonical/OG tags were left at their hardcoded default (the
       // 2016 question-paper page) for every topic-practice URL, so Google
@@ -1020,13 +1023,13 @@ async function init() {
       // Match the site's actual link format exactly (topic segments joined
       // with unencoded "/", as used everywhere topic links are generated),
       // so this doesn't itself become a mismatched/non-self canonical.
-      const topicCanonicalUrl = `https://upsca2z.com/test/engine.html?mode=practice&topic=${topic.split('/').map(encodeURIComponent).join('/')}`;
+      const topicCanonicalUrl = series ? `https://upsca2z.com/test/engine.html?series=${series}` : `https://upsca2z.com/test/engine.html?mode=practice&topic=${topic.split('/').map(encodeURIComponent).join('/')}`;
       const topicCanonicalEl = document.getElementById('canonical-link');
       if (topicCanonicalEl) topicCanonicalEl.setAttribute('href', topicCanonicalUrl);
       const topicOgUrlEl = document.getElementById('og-url');
       if (topicOgUrlEl) topicOgUrlEl.setAttribute('content', topicCanonicalUrl);
       const topicOgTitleEl = document.getElementById('og-title');
-      if (topicOgTitleEl) topicOgTitleEl.setAttribute('content', `${heading} – Free UPSC Topic Practice | UPSC A2Z`);
+      if (topicOgTitleEl) topicOgTitleEl.setAttribute('content', `${heading} – ${series ? 'UPSC Test Series' : 'Free UPSC Topic Practice'} | UPSC A2Z`);
 
       State.timeRemaining = computedDuration;
       State.duration = computedDuration;
@@ -1086,13 +1089,13 @@ async function init() {
     }, 1300);
 
   } catch(e) {
-    const notFoundLabel = isTopicMode ? `topic "${topicFileName}"` : `UPSC ${year} paper`;
+    const notFoundLabel = series ? `test "${series}"` : isTopicMode ? `topic "${topicFileName}"` : `UPSC ${year} paper`;
     document.getElementById('loading-screen').innerHTML = `
       <div style="color:white;text-align:center;padding:24px">
         <div style="font-size:2rem;margin-bottom:16px">❌</div>
-        <div style="font-family:var(--font-heading);font-size:1.2rem;margin-bottom:8px">${isTopicMode ? 'Topic test not found' : 'Paper not found'}</div>
+        <div style="font-family:var(--font-heading);font-size:1.2rem;margin-bottom:8px">${series ? 'Test not found' : isTopicMode ? 'Topic test not found' : 'Paper not found'}</div>
         <div style="color:rgba(255,255,255,0.5);font-size:14px">Could not load ${notFoundLabel} data.</div>
-        <a href="/test/" style="color:#F87171;margin-top:16px;display:block">← Back to Test Hub</a>
+        <a href="${series ? '/test-series/' : '/test/'}" style="color:#F87171;margin-top:16px;display:block">← Back to ${series ? 'Test Series' : 'Test Hub'}</a>
       </div>`;
   }
 }

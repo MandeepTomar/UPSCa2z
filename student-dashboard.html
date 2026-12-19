@@ -140,7 +140,7 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
   <ul class="links">
     <li><a href="./index.html">Home</a></li>
     <li><a href="./tracker.html">Tracker</a></li>
-    <li><a href="./student-dashboard.html" class="on">My Results</a></li>
+    <li><a href="./student-dashboard.html" class="on">My Results</a></li><li><a href="./test-series/">Test Series</a></li>
     <li><a href="./PYQ/index.html">PYQ Hub</a></li>
     <li><a href="./test/">Official Papers</a></li>
   </ul>
@@ -306,7 +306,7 @@ svg text{font-family:'IBM Plex Sans',sans-serif}
       var u=safeUrl(x.test_url),sb=x.subject_breakdown,det='';
       if(sb&&typeof sb==='object')det=Object.keys(sb).map(function(k){var d=sb[k];if(!d||!num(d.total))return '';var p=Math.round(num(d.correct)/num(d.total)*100);
         return '<div class="bar" style="margin:5px 0"><span class="n">'+esc(canon(k).n)+'</span><span class="t"><i class="'+(p<40?'low':p<65?'mid':'')+'" style="width:'+p+'%"></i></span><span class="p">'+num(d.correct)+'/'+num(d.total)+'</span></div>'}).join('');
-      return '<div class="att"><div class="att-top"><div><h3>'+esc(x.title||x.test_key)+(x.mode==='practice'?'<span class="pill">Topic</span>':'')+'</h3>'+
+      return '<div class="att"><div class="att-top"><div><h3>'+esc(x.title||x.test_key)+(x.mode==='practice'?'<span class="pill">'+(/^series:/.test(x.test_key||'')?'Series':'Topic')+'</span>':'')+'</h3>'+
         '<div class="meta">'+fmtDate(x.created_at)+' · '+fmtTime(x.time_taken)+' · ✔ '+num(x.correct)+' ✘ '+num(x.wrong)+' – '+num(x.skipped)+'</div></div>'+
         '<div class="sc"><b>'+num(x.score)+'<span>/'+num(x.max_score)+'</span></b><div class="meta">'+num(x.accuracy)+'% accuracy · '+pct(x)+'% score</div></div></div>'+
         '<div class="acts">'+(u?'<a class="btn sm" href="'+esc(u)+'">Retake</a>':'')+(det?'<button class="btn sm" data-d="'+i+'">Subject breakdown</button>':'')+'</div>'+(det?'<div class="det" id="d'+i+'" hidden>'+det+'</div>':'')+'</div>'}).join('');
